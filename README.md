@@ -15,7 +15,6 @@ AI basket (equal weight): **+1.8%** on the day, **+27.1%** YTD vs QQQ +7.1%.
 
 | Date | Company | Timing | EPS consensus | Typical move |
 |---|---|---|---:|---:|
-| 2026-12-01 | MRVL | after close | 0.79 | ±9.5% |
 | 2026-12-02 | CRM | after close | 2.41 | ±9.3% |
 | 2026-12-02 | SNOW | after close | -0.32 | ±15.8% |
 | 2026-12-09 | AVGO | after close | 3.45 | ±8.8% |
@@ -25,7 +24,7 @@ AI basket (equal weight): **+1.8%** on the day, **+27.1%** YTD vs QQQ +7.1%.
 
 **Volume-based flow signals:** inflow none; outflow NVDA, TSM, ASML, MU, ARM, MRVL, MSFT, AMZN, AAPL, ORCL, PLTR, NOW, CRM, DELL, SMCI, VRT.
 
-_Last updated 2026-12-01 03:15 UTC._
+_Last updated 2026-12-01 10:19 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
