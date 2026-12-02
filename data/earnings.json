@@ -721,10 +721,18 @@
   "next_date": null,
   "days": null,
   "estimated": false,
-  "avg_move": 9.490085402647512,
+  "avg_move": 9.323772852999463,
   "beats": 2,
   "n_hist": 4,
   "history": [
+   {
+    "quarter": "Oct 2026",
+    "date": "2026-12-01",
+    "eps": 0.85,
+    "consensus": 0.79,
+    "surprise_pct": 7.59,
+    "reaction": null
+   },
    {
     "quarter": "Jul 2026",
     "date": "2026-08-27",
@@ -748,19 +756,18 @@
     "consensus": 0.62,
     "surprise_pct": 6.45,
     "reaction": 14.700986041746699
-   },
-   {
-    "quarter": "Oct 2025",
-    "date": "2025-12-02",
-    "eps": 0.62,
-    "consensus": 0.58,
-    "surprise_pct": 6.9,
-    "reaction": 9.989023051591662
    }
   ],
-  "recent": null,
+  "recent": {
+   "quarter": "Oct 2026",
+   "date": "2026-12-01",
+   "eps": 0.85,
+   "consensus": 0.79,
+   "surprise_pct": 7.59,
+   "reaction": null
+  },
   "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": 0.79
+  "eps_qtr_mean": 1.03
  },
  {
   "symbol": "MSFT",
@@ -851,8 +858,8 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": 0.63
+  "eps_rev_1m_pct": -1.5873015873015928,
+  "eps_qtr_mean": 0.62
  },
  {
   "symbol": "NVDA",
