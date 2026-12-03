@@ -19,13 +19,14 @@ AI basket (equal weight): **-0.5%** on the day, **+31.1%** YTD vs QQQ +8.5%.
 | 2026-12-14 | ORCL | after close | 1.56 | ±8.9% |
 | 2026-12-17 | MU | after close | 37.95 | ±7.3% |
 | 2027-01-21 | TSM | TBC | 5.17 | ±3.7% |
+| 2027-01-27 | ASML | TBC | 17.08 | ±2.8% |
 | 2027-01-27 | META | TBC | 8.14 | ±8.6% |
 | 2027-01-27 | MSFT | TBC | 4.86 | ±7.4% |
 | 2027-01-27 | NOW | TBC | 0.62 | ±16.5% |
 
 **Volume-based flow signals:** inflow none; outflow NVDA, TSM, ASML, MU, ARM, MSFT, AAPL, ORCL, NOW, CRM, DELL, SMCI.
 
-_Last updated 2026-12-03 15:26 UTC._
+_Last updated 2026-12-03 21:19 UTC._
 <!-- RADAR:END -->
 
 ## What it covers

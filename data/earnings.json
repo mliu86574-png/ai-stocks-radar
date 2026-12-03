@@ -204,6 +204,57 @@
   "eps_qtr_mean": 5.17
  },
  {
+  "symbol": "ASML",
+  "next_date": "2027-01-27",
+  "days": 55,
+  "estimated": true,
+  "time": "tbd",
+  "eps_forecast": 17.08,
+  "n_ests": 3.0,
+  "last_year_eps": 8.55,
+  "fiscal_q": "Dec/2026",
+  "avg_move": 2.7872150173018806,
+  "beats": 3,
+  "n_hist": 4,
+  "history": [
+   {
+    "quarter": "Sep 2026",
+    "date": "2026-10-14",
+    "eps": 14.89,
+    "consensus": 12.47,
+    "surprise_pct": 19.41,
+    "reaction": -3.5115499254843474
+   },
+   {
+    "quarter": "Jun 2026",
+    "date": "2026-07-15",
+    "eps": 8.81,
+    "consensus": 7.98,
+    "surprise_pct": 10.4,
+    "reaction": 0.5198125746209703
+   },
+   {
+    "quarter": "Mar 2026",
+    "date": "2026-04-15",
+    "eps": 8.37,
+    "consensus": 7.72,
+    "surprise_pct": 8.42,
+    "reaction": -7.0783112691826355
+   },
+   {
+    "quarter": "Dec 2025",
+    "date": "2026-01-28",
+    "eps": 8.55,
+    "consensus": 9.01,
+    "surprise_pct": -5.11,
+    "reaction": 0.03918629991956912
+   }
+  ],
+  "recent": null,
+  "eps_rev_1m_pct": -0.8130081300813052,
+  "eps_qtr_mean": 17.08
+ },
+ {
   "symbol": "META",
   "next_date": "2027-01-27",
   "days": 55,
@@ -587,52 +638,6 @@
   "eps_qtr_mean": 0.29
  },
  {
-  "symbol": "ASML",
-  "next_date": null,
-  "days": null,
-  "estimated": false,
-  "avg_move": 2.7872150173018806,
-  "beats": 3,
-  "n_hist": 4,
-  "history": [
-   {
-    "quarter": "Sep 2026",
-    "date": "2026-10-14",
-    "eps": 14.89,
-    "consensus": 12.47,
-    "surprise_pct": 19.41,
-    "reaction": -3.5115499254843474
-   },
-   {
-    "quarter": "Jun 2026",
-    "date": "2026-07-15",
-    "eps": 8.81,
-    "consensus": 7.98,
-    "surprise_pct": 10.4,
-    "reaction": 0.5198125746209703
-   },
-   {
-    "quarter": "Mar 2026",
-    "date": "2026-04-15",
-    "eps": 8.37,
-    "consensus": 7.72,
-    "surprise_pct": 8.42,
-    "reaction": -7.0783112691826355
-   },
-   {
-    "quarter": "Dec 2025",
-    "date": "2026-01-28",
-    "eps": 8.55,
-    "consensus": 9.01,
-    "surprise_pct": -5.11,
-    "reaction": 0.03918629991956912
-   }
-  ],
-  "recent": null,
-  "eps_rev_1m_pct": -0.8130081300813052,
-  "eps_qtr_mean": 17.08
- },
- {
   "symbol": "CEG",
   "next_date": null,
   "days": null,
@@ -683,10 +688,18 @@
   "next_date": null,
   "days": null,
   "estimated": false,
-  "avg_move": 9.29334285241848,
+  "avg_move": 10.580378628327962,
   "beats": 4,
   "n_hist": 4,
   "history": [
+   {
+    "quarter": "Oct 2026",
+    "date": "2026-12-02",
+    "eps": 3.08,
+    "consensus": 2.41,
+    "surprise_pct": 27.8,
+    "reaction": null
+   },
    {
     "quarter": "Jul 2026",
     "date": "2026-08-26",
@@ -710,17 +723,16 @@
     "consensus": 2.14,
     "surprise_pct": 33.18,
     "reaction": 7.577391867112504
-   },
-   {
-    "quarter": "Oct 2025",
-    "date": "2025-12-03",
-    "eps": 2.66,
-    "consensus": 2.15,
-    "surprise_pct": 23.72,
-    "reaction": 5.432235524690032
    }
   ],
-  "recent": null,
+  "recent": {
+   "quarter": "Oct 2026",
+   "date": "2026-12-02",
+   "eps": 3.08,
+   "consensus": 2.41,
+   "surprise_pct": 27.8,
+   "reaction": null
+  },
   "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 2.31
  },
