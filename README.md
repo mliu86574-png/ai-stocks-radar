@@ -9,7 +9,7 @@ A daily, automated radar for US AI stocks: when each company reports, what the m
 ## Latest
 
 <!-- RADAR:START -->
-AI basket (equal weight): **+3.7%** on the day, **+31.8%** YTD vs QQQ +9.1%.
+AI basket (equal weight): **-0.5%** on the day, **+31.1%** YTD vs QQQ +8.5%.
 
 **Next earnings**
 
@@ -19,10 +19,13 @@ AI basket (equal weight): **+3.7%** on the day, **+31.8%** YTD vs QQQ +9.1%.
 | 2026-12-14 | ORCL | after close | 1.56 | ±8.9% |
 | 2026-12-17 | MU | after close | 37.95 | ±7.3% |
 | 2027-01-21 | TSM | TBC | 5.17 | ±3.7% |
+| 2027-01-27 | META | TBC | 8.14 | ±8.6% |
+| 2027-01-27 | MSFT | TBC | 4.86 | ±7.4% |
+| 2027-01-27 | NOW | TBC | 0.62 | ±16.5% |
 
-**Volume-based flow signals:** inflow SNOW; outflow NVDA, TSM, ASML, ARM, MSFT, ORCL, NOW, CRM, SMCI.
+**Volume-based flow signals:** inflow none; outflow NVDA, TSM, ASML, MU, ARM, MSFT, AAPL, ORCL, NOW, CRM, DELL, SMCI.
 
-_Last updated 2026-12-02 17:09 UTC._
+_Last updated 2026-12-03 15:26 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
