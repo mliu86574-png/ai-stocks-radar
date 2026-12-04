@@ -6,7 +6,7 @@
   "estimated": false,
   "time": "after",
   "eps_forecast": 3.45,
-  "n_ests": 10.0,
+  "n_ests": 11.0,
   "last_year_eps": 1.61,
   "fiscal_q": "Oct/2026",
   "avg_move": 8.818401143131988,
@@ -450,7 +450,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 1.730103806228378,
+  "eps_rev_1m_pct": -0.3389830508474634,
   "eps_qtr_mean": 2.94
  },
  {
@@ -496,7 +496,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 13.596491228070185,
+  "eps_rev_1m_pct": 8.823529411764696,
   "eps_qtr_mean": 2.59
  },
  {
@@ -588,7 +588,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 13.33333333333333,
+  "eps_rev_1m_pct": 8.18181818181818,
   "eps_qtr_mean": 1.19
  },
  {
@@ -832,8 +832,8 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": -0.31847133757962887,
-  "eps_qtr_mean": 3.13
+  "eps_rev_1m_pct": 0.0,
+  "eps_qtr_mean": 3.11
  },
  {
   "symbol": "MRVL",
@@ -885,8 +885,8 @@
    "surprise_pct": 7.59,
    "reaction": 6.202994549092655
   },
-  "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": 1.03
+  "eps_rev_1m_pct": 7.7669902912621325,
+  "eps_qtr_mean": 1.11
  },
  {
   "symbol": "NVDA",
@@ -984,7 +984,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 10.81081081081081,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 0.41
  },
  {
@@ -1030,7 +1030,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 71.13402061855669,
+  "eps_rev_1m_pct": -1.7751479289940808,
   "eps_qtr_mean": 1.66
  },
  {

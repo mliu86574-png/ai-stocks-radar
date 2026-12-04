@@ -26,7 +26,7 @@ AI basket (equal weight): **+0.7%** on the day, **+32.1%** YTD vs QQQ +9.4%.
 
 **Volume-based flow signals:** inflow none; outflow NVDA, TSM, ASML, ARM, MSFT, GOOGL, AMZN, AAPL, ORCL, NOW, CRM, SNOW, SMCI.
 
-_Last updated 2026-12-04 10:57 UTC._
+_Last updated 2026-12-04 21:19 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
