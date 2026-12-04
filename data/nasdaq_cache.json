@@ -5,7 +5,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -38,7 +38,7 @@
      "surprise_pct": 8.28
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -51,7 +51,7 @@
     "net_shares": 389624488.0,
     "net_pct": 2.025395269378643
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -60,7 +60,7 @@
     "net_shares_3m": -3509263.0,
     "net_shares_12m": -52466123.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -69,28 +69,28 @@
     "days_to_cover": 1.0,
     "si_change_pct": 9.209108872268734
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 3626327000000.0,
+    "market_cap": 3477630000000.0,
     "target_1y": 230.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.87,
     "eps_rev_1m_pct": 4.744525547445244
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "AMD": {
@@ -99,7 +99,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -132,7 +132,7 @@
      "surprise_pct": 11.71
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -145,7 +145,7 @@
     "net_shares": 26136191.0,
     "net_pct": 1.9226446766470475
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -154,7 +154,7 @@
     "net_shares_3m": -284767.0,
     "net_shares_12m": -1789919.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -163,28 +163,28 @@
     "days_to_cover": 1.032063,
     "si_change_pct": 26.95875174383129
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 812075911488.0,
+    "market_cap": 761657606514.0,
     "target_1y": 650.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.59,
     "eps_rev_1m_pct": 13.596491228070185
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "AVGO": {
@@ -193,7 +193,7 @@
     "date": "2026-12-09",
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -226,7 +226,7 @@
      "surprise_pct": 8.05
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -239,7 +239,7 @@
     "net_shares": 28952422.0,
     "net_pct": 0.6840207175486743
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -248,7 +248,7 @@
     "net_shares_3m": -784277.0,
     "net_shares_12m": -3688245.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -257,28 +257,28 @@
     "days_to_cover": 1.8391,
     "si_change_pct": 11.313458342243642
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1642462827651.0,
+    "market_cap": 1570858379676.0,
     "target_1y": 512.5
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 3.45,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "TSM": {
@@ -287,7 +287,7 @@
     "date": "2027-01-21",
     "estimated": true
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -320,7 +320,7 @@
      "surprise_pct": 11.35
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -333,7 +333,7 @@
     "net_shares": 10531435.0,
     "net_pct": 1.358164866277117
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -342,28 +342,28 @@
     "net_shares_3m": 12999.0,
     "net_shares_12m": -656474.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1949399733217.0,
+    "market_cap": 1868353332986.0,
     "target_1y": 540.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 5.17,
     "eps_rev_1m_pct": -0.9578544061302652
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "ASML": {
@@ -372,7 +372,7 @@
     "date": "2027-01-27",
     "estimated": true
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -405,7 +405,7 @@
      "surprise_pct": -5.11
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -418,7 +418,7 @@
     "net_shares": -1499752.0,
     "net_pct": -1.997599846526996
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -427,7 +427,7 @@
     "net_shares_3m": 0.0,
     "net_shares_12m": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -436,28 +436,28 @@
     "days_to_cover": 1.0,
     "si_change_pct": 33.722028715232156
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 527683033505.0,
+    "market_cap": 516571442223.0,
     "target_1y": 2225.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 17.08,
     "eps_rev_1m_pct": -0.8130081300813052
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "MU": {
@@ -466,7 +466,7 @@
     "date": "2026-12-17",
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -499,7 +499,7 @@
      "surprise_pct": 25.61
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -512,7 +512,7 @@
     "net_shares": -4577055.0,
     "net_pct": -0.4603171804119128
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -521,7 +521,7 @@
     "net_shares_3m": -340581.0,
     "net_shares_12m": -765607.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -530,28 +530,28 @@
     "days_to_cover": 1.0,
     "si_change_pct": 2.3118223357992296
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 861795407246.0,
+    "market_cap": 825230270882.0,
     "target_1y": 1500.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 37.95,
     "eps_rev_1m_pct": 0.052728710783034316
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "ARM": {
@@ -560,7 +560,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -593,7 +593,7 @@
      "surprise_pct": 0.0
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -606,7 +606,7 @@
     "net_shares": -4582166.0,
     "net_pct": -4.747632530432626
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -615,7 +615,7 @@
     "net_shares_3m": -84249.0,
     "net_shares_12m": -201875.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -624,28 +624,28 @@
     "days_to_cover": 2.583332,
     "si_change_pct": 6.94855971266608
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 191338415415.0,
+    "market_cap": 178761282336.0,
     "target_1y": 255.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 0.29,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "MRVL": {
@@ -654,7 +654,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -687,7 +687,7 @@
      "surprise_pct": 6.45
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -700,16 +700,16 @@
     "net_shares": 4877827.0,
     "net_pct": 0.6327864085434259
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
     "buys_3m": 0.0,
-    "sells_3m": 14.0,
-    "net_shares_3m": -76125.0,
-    "net_shares_12m": -1481133.0
+    "sells_3m": 15.0,
+    "net_shares_3m": -86125.0,
+    "net_shares_12m": -1491133.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -718,28 +718,28 @@
     "days_to_cover": 1.0,
     "si_change_pct": 25.46331451523194
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 141784136987.0,
+    "market_cap": 132563118477.0,
     "target_1y": 285.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.03,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "MSFT": {
@@ -748,7 +748,7 @@
     "date": "2027-01-27",
     "estimated": true
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -781,7 +781,7 @@
      "surprise_pct": 6.7
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -794,7 +794,7 @@
     "net_shares": 177475582.0,
     "net_pct": 2.795166337625101
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -803,7 +803,7 @@
     "net_shares_3m": 24522.0,
     "net_shares_12m": 29329.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -812,28 +812,28 @@
     "days_to_cover": 2.253683,
     "si_change_pct": 9.787411283120262
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 3468552689403.0,
+    "market_cap": 3398969246450.0,
     "target_1y": 630.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 4.86,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "GOOGL": {
@@ -842,7 +842,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -875,7 +875,7 @@
      "surprise_pct": 9.73
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -888,7 +888,7 @@
     "net_shares": 17918387.0,
     "net_pct": 0.34001023108878803
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -897,7 +897,7 @@
     "net_shares_3m": -519163.0,
     "net_shares_12m": -1385728.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -906,28 +906,28 @@
     "days_to_cover": 2.094938,
     "si_change_pct": -10.240852451721294
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 3585149233200.0,
+    "market_cap": 3526533900000.0,
     "target_1y": 400.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 3.13,
     "eps_rev_1m_pct": -0.31847133757962887
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "AMZN": {
@@ -936,7 +936,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -969,7 +969,7 @@
      "surprise_pct": -1.52
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -982,7 +982,7 @@
     "net_shares": 148261025.0,
     "net_pct": 1.8053113096533073
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -991,7 +991,7 @@
     "net_shares_3m": -842864.0,
     "net_shares_12m": -4083839.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -1000,28 +1000,28 @@
     "days_to_cover": 2.021185,
     "si_change_pct": 7.251976065746746
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Catalog/Specialty Distribution",
-    "market_cap": 2797791405294.0,
+    "market_cap": 2766865829739.0,
     "target_1y": 330.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.47,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "META": {
@@ -1030,7 +1030,7 @@
     "date": "2027-01-27",
     "estimated": true
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1063,7 +1063,7 @@
      "surprise_pct": 8.16
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1076,7 +1076,7 @@
     "net_shares": 56645112.0,
     "net_pct": 2.9080005088069325
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1085,7 +1085,7 @@
     "net_shares_3m": -189784.0,
     "net_shares_12m": 72900.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -1094,28 +1094,28 @@
     "days_to_cover": 3.320117,
     "si_change_pct": -20.658558330372088
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 1604066948670.0,
+    "market_cap": 1592538300619.0,
     "target_1y": 850.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 8.14,
     "eps_rev_1m_pct": -0.2450980392156854
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "AAPL": {
@@ -1124,7 +1124,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1157,7 +1157,7 @@
      "surprise_pct": 7.17
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1170,7 +1170,7 @@
     "net_shares": 82018944.0,
     "net_pct": 0.7345698889182976
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1179,7 +1179,7 @@
     "net_shares_3m": -946322.0,
     "net_shares_12m": -1609900.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -1188,28 +1188,28 @@
     "days_to_cover": 2.802952,
     "si_change_pct": -0.9119218015823494
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 5039252091230.0,
+    "market_cap": 5061558990600.0,
     "target_1y": 360.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Hold"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.94,
     "eps_rev_1m_pct": 1.730103806228378
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "ORCL": {
@@ -1218,7 +1218,7 @@
     "date": "2026-12-14",
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1251,7 +1251,7 @@
      "surprise_pct": 51.16
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1264,7 +1264,7 @@
     "net_shares": 124365027.0,
     "net_pct": 8.025403629655445
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1273,28 +1273,28 @@
     "net_shares_3m": -290304.0,
     "net_shares_12m": -606144.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 325595892480.0,
+    "market_cap": 306878966640.0,
     "target_1y": 225.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.56,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "PLTR": {
@@ -1303,7 +1303,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1336,7 +1336,7 @@
      "surprise_pct": 41.18
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1349,7 +1349,7 @@
     "net_shares": 90768852.0,
     "net_pct": 5.256986692307048
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1358,7 +1358,7 @@
     "net_shares_3m": 1794602.0,
     "net_shares_12m": -940535.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -1367,28 +1367,28 @@
     "days_to_cover": 1.923313,
     "si_change_pct": -3.5831094448161016
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 437757501076.0,
+    "market_cap": 428378291209.0,
     "target_1y": 245.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 0.41,
     "eps_rev_1m_pct": 10.81081081081081
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "NOW": {
@@ -1397,7 +1397,7 @@
     "date": "2027-01-27",
     "estimated": true
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1430,7 +1430,7 @@
      "surprise_pct": 8.33
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1443,7 +1443,7 @@
     "net_shares": 27251983.0,
     "net_pct": 2.8422708389807405
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1452,28 +1452,28 @@
     "net_shares_3m": -48010.0,
     "net_shares_12m": -338095.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 91074120000.0,
+    "market_cap": 90544740000.0,
     "target_1y": 160.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 0.62,
     "eps_rev_1m_pct": -1.5873015873015928
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "CRM": {
@@ -1482,7 +1482,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1515,7 +1515,7 @@
      "surprise_pct": 33.18
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1528,37 +1528,37 @@
     "net_shares": -22742013.0,
     "net_pct": -2.953357207731934
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
     "buys_3m": 1.0,
-    "sells_3m": 11.0,
-    "net_shares_3m": -22576.0,
+    "sells_3m": 10.0,
+    "net_shares_3m": -18076.0,
     "net_shares_12m": 109525.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 150452630000.0,
+    "market_cap": 149209900000.0,
     "target_1y": 282.5
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.31,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "SNOW": {
@@ -1567,7 +1567,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1600,7 +1600,7 @@
      "surprise_pct": -23.08
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1613,7 +1613,7 @@
     "net_shares": 22826804.0,
     "net_pct": 7.104303950769811
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1622,28 +1622,28 @@
     "net_shares_3m": -1733192.0,
     "net_shares_12m": -6660243.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 100068192000.0,
+    "market_cap": 96737760000.0,
     "target_1y": 440.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": -0.34,
     "eps_rev_1m_pct": 0.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "ANET": {
@@ -1652,7 +1652,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1685,7 +1685,7 @@
      "surprise_pct": 10.45
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1698,7 +1698,7 @@
     "net_shares": 16119698.0,
     "net_pct": 1.5949588288146717
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1707,28 +1707,28 @@
     "net_shares_3m": -3274091.0,
     "net_shares_12m": -10581693.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Communications Equipment",
-    "market_cap": 254082843592.0,
+    "market_cap": 245415903574.0,
     "target_1y": 249.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.19,
     "eps_rev_1m_pct": 13.33333333333333
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "DELL": {
@@ -1737,7 +1737,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1770,7 +1770,7 @@
      "surprise_pct": 8.73
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1783,7 +1783,7 @@
     "net_shares": -7672961.0,
     "net_pct": -2.9058815625808596
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1792,28 +1792,28 @@
     "net_shares_3m": -2211011.0,
     "net_shares_12m": -16005773.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 239145070594.0,
+    "market_cap": 227067934570.0,
     "target_1y": 502.5
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 8.2,
     "eps_rev_1m_pct": 11.716621253405979
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "SMCI": {
@@ -1822,7 +1822,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1855,7 +1855,7 @@
      "surprise_pct": 36.59
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1868,7 +1868,7 @@
     "net_shares": -8995606.0,
     "net_pct": -1.7877030192522305
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1877,7 +1877,7 @@
     "net_shares_3m": -421455.0,
     "net_shares_12m": -1377412.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -1886,28 +1886,28 @@
     "days_to_cover": 1.453444,
     "si_change_pct": 11.168367928235767
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 17100357900.0,
+    "market_cap": 16421353712.0,
     "target_1y": 43.5
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Hold"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.66,
     "eps_rev_1m_pct": 71.13402061855669
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "VRT": {
@@ -1916,7 +1916,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -1949,7 +1949,7 @@
      "surprise_pct": 5.43
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -1962,7 +1962,7 @@
     "net_shares": -1257503.0,
     "net_pct": -0.35678504545873246
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -1971,28 +1971,28 @@
     "net_shares_3m": -118872.0,
     "net_shares_12m": -511521.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 79158796047.0,
+    "market_cap": 75810695686.0,
     "target_1y": 327.5
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.28,
     "eps_rev_1m_pct": 0.4405286343612147
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "CEG": {
@@ -2001,7 +2001,7 @@
     "date": null,
     "estimated": false
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "surprises": {
    "value": [
@@ -2034,7 +2034,7 @@
      "surprise_pct": 4.55
     }
    ],
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "institutional": {
    "value": {
@@ -2047,7 +2047,7 @@
     "net_shares": 6127502.0,
     "net_pct": 1.8464607139974827
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "insider": {
    "value": {
@@ -2056,7 +2056,7 @@
     "net_shares_3m": 0.0,
     "net_shares_12m": -58908.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "short": {
    "value": {
@@ -2065,28 +2065,28 @@
     "days_to_cover": 2.688914,
     "si_change_pct": 13.708332566716841
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "summary": {
    "value": {
     "industry": "Electric Utilities: Central",
-    "market_cap": 92645324719.0,
+    "market_cap": 90398546378.0,
     "target_1y": 346.0
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "ratings": {
    "value": {
     "rating": "Buy"
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   },
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.77,
     "eps_rev_1m_pct": -8.881578947368418
    },
-   "fetched": "2026-12-03"
+   "fetched": "2026-12-04"
   }
  },
  "_calendar": {
@@ -2185,7 +2185,7 @@
    "UCFI": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": 0.07,
     "fiscal_q": "Sep/2026"
    },
@@ -2248,7 +2248,7 @@
    "NTRB": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": -0.32,
     "fiscal_q": "Oct/2026"
    },
@@ -2262,7 +2262,7 @@
    "LITB": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": 0.15,
     "fiscal_q": "Sep/2026"
    },
@@ -2311,35 +2311,35 @@
    "OPHI": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": -2.7,
     "fiscal_q": "Sep/2026"
    },
    "CETY": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": -0.47,
     "fiscal_q": "Sep/2026"
    },
    "REBN": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": -0.68,
     "fiscal_q": "Sep/2026"
    },
    "ALAR": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": 0.19,
     "fiscal_q": "Sep/2026"
    },
    "EOCN": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": null,
     "last_year_eps": -2.64,
     "fiscal_q": "Sep/2026"
    },
@@ -2660,14 +2660,14 @@
    "VIRC": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 10.0,
+    "n_ests": 2.0,
     "last_year_eps": -0.08,
     "fiscal_q": "Oct/2026"
    },
    "COE": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 10.0,
+    "n_ests": 2.0,
     "last_year_eps": -0.8,
     "fiscal_q": "Sep/2026"
    }
