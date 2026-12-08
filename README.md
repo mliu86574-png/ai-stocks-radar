@@ -9,7 +9,7 @@ A daily, automated radar for US AI stocks: when each company reports, what the m
 ## Latest
 
 <!-- RADAR:START -->
-AI basket (equal weight): **-4.3%** on the day, **+26.3%** YTD vs QQQ +6.5%.
+AI basket (equal weight): **-3.2%** on the day, **+22.3%** YTD vs QQQ +6.5%.
 
 **Next earnings**
 
@@ -24,9 +24,9 @@ AI basket (equal weight): **-4.3%** on the day, **+26.3%** YTD vs QQQ +6.5%.
 | 2027-01-27 | MSFT | TBC | 4.86 | ±7.4% |
 | 2027-01-27 | NOW | TBC | 0.62 | ±16.5% |
 
-**Volume-based flow signals:** inflow MRVL, ANET; outflow NVDA, TSM, ASML, MSFT, GOOGL, AMZN, AAPL, ORCL, NOW, CRM, SMCI.
+**Volume-based flow signals:** inflow none; outflow NVDA, TSM, ASML, MSFT, GOOGL, AMZN, AAPL, ORCL, NOW, CRM, SNOW, SMCI.
 
-_Last updated 2026-12-05 03:13 UTC._
+_Last updated 2026-12-08 02:41 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
