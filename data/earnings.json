@@ -408,6 +408,57 @@
   "eps_qtr_mean": 0.62
  },
  {
+  "symbol": "PLTR",
+  "next_date": "2027-02-01",
+  "days": 55,
+  "estimated": true,
+  "time": "tbd",
+  "eps_forecast": 0.41,
+  "n_ests": 11.0,
+  "last_year_eps": 0.24,
+  "fiscal_q": "Dec/2026",
+  "avg_move": 12.568989662930084,
+  "beats": 3,
+  "n_hist": 4,
+  "history": [
+   {
+    "quarter": "Sep 2026",
+    "date": "2026-11-02",
+    "eps": 0.32,
+    "consensus": 0.32,
+    "surprise_pct": 0.0,
+    "reaction": -4.730867416218565
+   },
+   {
+    "quarter": "Jun 2026",
+    "date": "2026-08-03",
+    "eps": 0.31,
+    "consensus": 0.28,
+    "surprise_pct": 10.71,
+    "reaction": 32.17942467089223
+   },
+   {
+    "quarter": "Mar 2026",
+    "date": "2026-05-04",
+    "eps": 0.25,
+    "consensus": 0.22,
+    "surprise_pct": 13.64,
+    "reaction": -5.663913375442487
+   },
+   {
+    "quarter": "Dec 2025",
+    "date": "2026-02-02",
+    "eps": 0.24,
+    "consensus": 0.17,
+    "surprise_pct": 41.18,
+    "reaction": 7.70175318916706
+   }
+  ],
+  "recent": null,
+  "eps_rev_1m_pct": 0.0,
+  "eps_qtr_mean": 0.41
+ },
+ {
   "symbol": "AAPL",
   "next_date": null,
   "days": null,
@@ -496,7 +547,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 0.3875968992248069,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 2.59
  },
  {
@@ -588,7 +639,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 0.8474576271186418,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 1.19
  },
  {
@@ -634,7 +685,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": -3.3333333333333326,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 0.29
  },
  {
@@ -733,8 +784,8 @@
    "surprise_pct": 27.8,
    "reaction": -5.969458583988896
   },
-  "eps_rev_1m_pct": -12.121212121212132,
-  "eps_qtr_mean": 2.03
+  "eps_rev_1m_pct": -10.389610389610393,
+  "eps_qtr_mean": 2.07
  },
  {
   "symbol": "DELL",
@@ -942,52 +993,6 @@
   "eps_qtr_mean": 2.87
  },
  {
-  "symbol": "PLTR",
-  "next_date": null,
-  "days": null,
-  "estimated": false,
-  "avg_move": 12.568989662930084,
-  "beats": 3,
-  "n_hist": 4,
-  "history": [
-   {
-    "quarter": "Sep 2026",
-    "date": "2026-11-02",
-    "eps": 0.32,
-    "consensus": 0.32,
-    "surprise_pct": 0.0,
-    "reaction": -4.730867416218565
-   },
-   {
-    "quarter": "Jun 2026",
-    "date": "2026-08-03",
-    "eps": 0.31,
-    "consensus": 0.28,
-    "surprise_pct": 10.71,
-    "reaction": 32.17942467089223
-   },
-   {
-    "quarter": "Mar 2026",
-    "date": "2026-05-04",
-    "eps": 0.25,
-    "consensus": 0.22,
-    "surprise_pct": 13.64,
-    "reaction": -5.663913375442487
-   },
-   {
-    "quarter": "Dec 2025",
-    "date": "2026-02-02",
-    "eps": 0.24,
-    "consensus": 0.17,
-    "surprise_pct": 41.18,
-    "reaction": 7.70175318916706
-   }
-  ],
-  "recent": null,
-  "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": 0.41
- },
- {
   "symbol": "SMCI",
   "next_date": null,
   "days": null,
@@ -1030,7 +1035,7 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": -1.1904761904761862,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 1.66
  },
  {
@@ -1083,8 +1088,8 @@
    "surprise_pct": -118.75,
    "reaction": -5.375016682236755
   },
-  "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": -0.34
+  "eps_rev_1m_pct": -11.764705882352954,
+  "eps_qtr_mean": -0.3
  },
  {
   "symbol": "VRT",

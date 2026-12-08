@@ -43,13 +43,13 @@
   "institutional": {
    "value": {
     "inst_pct": 79.82,
-    "inst_shares": 19237085652.0,
-    "inc_holders": 3348.0,
-    "dec_holders": 2648.0,
+    "inst_shares": 19237095741.0,
+    "inc_holders": 3349.0,
+    "dec_holders": 2647.0,
     "new_holders": 259.0,
     "soldout_holders": 131.0,
-    "net_shares": 389610494.0,
-    "net_pct": 2.0253093480378292
+    "net_shares": 389625357.0,
+    "net_pct": 2.0253855480356733
    },
    "fetched": "2026-12-08"
   },
@@ -74,8 +74,8 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 3235425000000.0,
-    "target_1y": 230.0
+    "market_cap": 3126252000000.0,
+    "target_1y": 225.0
    },
    "fetched": "2026-12-08"
   },
@@ -137,13 +137,13 @@
   "institutional": {
    "value": {
     "inst_pct": 82.89,
-    "inst_shares": 1359402480.0,
+    "inst_shares": 1359403273.0,
     "inc_holders": 2048.0,
     "dec_holders": 1931.0,
     "new_holders": 340.0,
     "soldout_holders": 176.0,
-    "net_shares": 26188010.0,
-    "net_pct": 1.9264353556277167
+    "net_shares": 26187328.0,
+    "net_pct": 1.9263840627813464
    },
    "fetched": "2026-12-08"
   },
@@ -168,7 +168,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 736663775303.0,
+    "market_cap": 693835214050.0,
     "target_1y": 650.0
    },
    "fetched": "2026-12-08"
@@ -182,7 +182,7 @@
   "momentum": {
    "value": {
     "eps_qtr_mean": 2.59,
-    "eps_rev_1m_pct": 0.3875968992248069
+    "eps_rev_1m_pct": 0.0
    },
    "fetched": "2026-12-08"
   }
@@ -231,13 +231,13 @@
   "institutional": {
    "value": {
     "inst_pct": 88.67,
-    "inst_shares": 4232938262.0,
+    "inst_shares": 4232893574.0,
     "inc_holders": 2720.0,
     "dec_holders": 2134.0,
     "new_holders": 232.0,
-    "soldout_holders": 194.0,
-    "net_shares": 29121544.0,
-    "net_pct": 0.6879746926958605
+    "soldout_holders": 195.0,
+    "net_shares": 29041889.0,
+    "net_pct": 0.6861001462069833
    },
    "fetched": "2026-12-08"
   },
@@ -262,8 +262,8 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1506143234322.0,
-    "target_1y": 512.5
+    "market_cap": 1489706671971.0,
+    "target_1y": 507.5
    },
    "fetched": "2026-12-08"
   },
@@ -325,13 +325,13 @@
   "institutional": {
    "value": {
     "inst_pct": 14.95,
-    "inst_shares": 775440860.0,
+    "inst_shares": 775440286.0,
     "inc_holders": 1854.0,
     "dec_holders": 1587.0,
     "new_holders": 242.0,
     "soldout_holders": 154.0,
-    "net_shares": 10506485.0,
-    "net_pct": 1.3549047441219437
+    "net_shares": 10506101.0,
+    "net_pct": 1.3548562268017115
    },
    "fetched": "2026-12-08"
   },
@@ -347,8 +347,8 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1804436921151.0,
-    "target_1y": 540.0
+    "market_cap": 1751119650738.0,
+    "target_1y": 560.0
    },
    "fetched": "2026-12-08"
   },
@@ -410,13 +410,13 @@
   "institutional": {
    "value": {
     "inst_pct": 19.34,
-    "inst_shares": 75074041.0,
-    "inc_holders": 1266.0,
-    "dec_holders": 1123.0,
+    "inst_shares": 75074085.0,
+    "inc_holders": 1267.0,
+    "dec_holders": 1121.0,
     "new_holders": 204.0,
-    "soldout_holders": 195.0,
-    "net_shares": -1503663.0,
-    "net_pct": -2.0029067037965893
+    "soldout_holders": 194.0,
+    "net_shares": -1489317.0,
+    "net_pct": -1.9837964059102418
    },
    "fetched": "2026-12-08"
   },
@@ -441,7 +441,7 @@
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 525251048039.0,
+    "market_cap": 512366535498.0,
     "target_1y": 2225.0
    },
    "fetched": "2026-12-08"
@@ -504,13 +504,13 @@
   "institutional": {
    "value": {
     "inst_pct": 77.63,
-    "inst_shares": 994333092.0,
-    "inc_holders": 2467.0,
-    "dec_holders": 1584.0,
+    "inst_shares": 994335130.0,
+    "inc_holders": 2468.0,
+    "dec_holders": 1583.0,
     "new_holders": 397.0,
     "soldout_holders": 202.0,
-    "net_shares": -4463864.0,
-    "net_pct": -0.44893044754463424
+    "net_shares": -4460802.0,
+    "net_pct": -0.44862158294658666
    },
    "fetched": "2026-12-08"
   },
@@ -535,7 +535,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 789016286695.0,
+    "market_cap": 753278057070.0,
     "target_1y": 1500.0
    },
    "fetched": "2026-12-08"
@@ -629,7 +629,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 169039754337.0,
+    "market_cap": 163130310684.0,
     "target_1y": 255.0
    },
    "fetched": "2026-12-08"
@@ -643,7 +643,7 @@
   "momentum": {
    "value": {
     "eps_qtr_mean": 0.29,
-    "eps_rev_1m_pct": -3.3333333333333326
+    "eps_rev_1m_pct": 0.0
    },
    "fetched": "2026-12-08"
   }
@@ -692,13 +692,13 @@
   "institutional": {
    "value": {
     "inst_pct": 87.77,
-    "inst_shares": 770797369.0,
-    "inc_holders": 1442.0,
-    "dec_holders": 945.0,
+    "inst_shares": 770796997.0,
+    "inc_holders": 1441.0,
+    "dec_holders": 946.0,
     "new_holders": 330.0,
     "soldout_holders": 202.0,
-    "net_shares": 5045801.0,
-    "net_pct": 0.6546209422777622
+    "net_shares": 5044746.0,
+    "net_pct": 0.6544843868923376
    },
    "fetched": "2026-12-08"
   },
@@ -723,8 +723,8 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 133625731086.0,
-    "target_1y": 285.0
+    "market_cap": 128786891849.0,
+    "target_1y": 245.0
    },
    "fetched": "2026-12-08"
   },
@@ -786,13 +786,13 @@
   "institutional": {
    "value": {
     "inst_pct": 85.5,
-    "inst_shares": 6349445206.0,
-    "inc_holders": 3259.0,
-    "dec_holders": 3088.0,
-    "new_holders": 300.0,
-    "soldout_holders": 112.0,
-    "net_shares": 177435516.0,
-    "net_pct": 2.7945042479038915
+    "inst_shares": 6349404957.0,
+    "inc_holders": 3257.0,
+    "dec_holders": 3090.0,
+    "new_holders": 299.0,
+    "soldout_holders": 113.0,
+    "net_shares": 177372830.0,
+    "net_pct": 2.793534688702641
    },
    "fetched": "2026-12-08"
   },
@@ -817,7 +817,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 3420802258433.0,
+    "market_cap": 3540958086285.0,
     "target_1y": 630.0
    },
    "fetched": "2026-12-08"
@@ -880,13 +880,13 @@
   "institutional": {
    "value": {
     "inst_pct": 89.81,
-    "inst_shares": 5270014600.0,
-    "inc_holders": 2903.0,
-    "dec_holders": 2709.0,
+    "inst_shares": 5269970966.0,
+    "inc_holders": 2902.0,
+    "dec_holders": 2710.0,
     "new_holders": 209.0,
-    "soldout_holders": 148.0,
-    "net_shares": 17892640.0,
-    "net_pct": 0.33951784497902526
+    "soldout_holders": 149.0,
+    "net_shares": 17804126.0,
+    "net_pct": 0.3378410643031235
    },
    "fetched": "2026-12-08"
   },
@@ -911,8 +911,8 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 3559235940000.0,
-    "target_1y": 400.0
+    "market_cap": 3497827410000.0,
+    "target_1y": 388.5
    },
    "fetched": "2026-12-08"
   },
@@ -974,13 +974,13 @@
   "institutional": {
    "value": {
     "inst_pct": 75.95,
-    "inst_shares": 8212617129.0,
-    "inc_holders": 3382.0,
-    "dec_holders": 2653.0,
+    "inst_shares": 8212538970.0,
+    "inc_holders": 3381.0,
+    "dec_holders": 2654.0,
     "new_holders": 221.0,
-    "soldout_holders": 107.0,
-    "net_shares": 148072276.0,
-    "net_pct": 1.8029852563945088
+    "soldout_holders": 108.0,
+    "net_shares": 147908163.0,
+    "net_pct": 1.8010040931349152
    },
    "fetched": "2026-12-08"
   },
@@ -1005,7 +1005,7 @@
   "summary": {
    "value": {
     "industry": "Catalog/Specialty Distribution",
-    "market_cap": 2770866690913.0,
+    "market_cap": 2802873580298.0,
     "target_1y": 330.0
    },
    "fetched": "2026-12-08"
@@ -1068,21 +1068,21 @@
   "institutional": {
    "value": {
     "inst_pct": 87.96,
-    "inst_shares": 1947910575.0,
-    "inc_holders": 2894.0,
-    "dec_holders": 2340.0,
+    "inst_shares": 1947909592.0,
+    "inc_holders": 2893.0,
+    "dec_holders": 2341.0,
     "new_holders": 410.0,
     "soldout_holders": 145.0,
-    "net_shares": 56649409.0,
-    "net_pct": 2.908214048789175
+    "net_shares": 56644792.0,
+    "net_pct": 2.9079784930798778
    },
    "fetched": "2026-12-08"
   },
   "insider": {
    "value": {
     "buys_3m": 2.0,
-    "sells_3m": 46.0,
-    "net_shares_3m": -191250.0,
+    "sells_3m": 44.0,
+    "net_shares_3m": -185896.0,
     "net_shares_12m": 71434.0
    },
    "fetched": "2026-12-08"
@@ -1099,7 +1099,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 1680933123148.0,
+    "market_cap": 1688065036244.0,
     "target_1y": 850.0
    },
    "fetched": "2026-12-08"
@@ -1162,21 +1162,21 @@
   "institutional": {
    "value": {
     "inst_pct": 76.83,
-    "inst_shares": 11165760633.0,
-    "inc_holders": 2694.0,
-    "dec_holders": 3437.0,
+    "inst_shares": 11165647868.0,
+    "inc_holders": 2693.0,
+    "dec_holders": 3438.0,
     "new_holders": 182.0,
-    "soldout_holders": 89.0,
-    "net_shares": 82288948.0,
-    "net_pct": 0.7369757484931031
+    "soldout_holders": 90.0,
+    "net_shares": 82056234.0,
+    "net_pct": 0.7348989952940186
    },
    "fetched": "2026-12-08"
   },
   "insider": {
    "value": {
     "buys_3m": 0.0,
-    "sells_3m": 30.0,
-    "net_shares_3m": -948720.0,
+    "sells_3m": 29.0,
+    "net_shares_3m": -947282.0,
     "net_shares_12m": -1612298.0
    },
    "fetched": "2026-12-08"
@@ -1193,7 +1193,7 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 5059960450580.0,
+    "market_cap": 5144828393460.0,
     "target_1y": 360.0
    },
    "fetched": "2026-12-08"
@@ -1256,13 +1256,13 @@
   "institutional": {
    "value": {
     "inst_pct": 49.83,
-    "inst_shares": 1549656598.0,
-    "inc_holders": 1646.0,
-    "dec_holders": 1871.0,
+    "inst_shares": 1549650602.0,
+    "inc_holders": 1645.0,
+    "dec_holders": 1872.0,
     "new_holders": 226.0,
-    "soldout_holders": 261.0,
-    "net_shares": 124242214.0,
-    "net_pct": 8.01740296271755
+    "soldout_holders": 262.0,
+    "net_shares": 124227021.0,
+    "net_pct": 8.01645356957697
    },
    "fetched": "2026-12-08"
   },
@@ -1278,7 +1278,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 292818594240.0,
+    "market_cap": 293982732600.0,
     "target_1y": 225.0
    },
    "fetched": "2026-12-08"
@@ -1300,8 +1300,8 @@
  "PLTR": {
   "earnings_date": {
    "value": {
-    "date": null,
-    "estimated": false
+    "date": "2027-02-01",
+    "estimated": true
    },
    "fetched": "2026-12-08"
   },
@@ -1341,13 +1341,13 @@
   "institutional": {
    "value": {
     "inst_pct": 74.86,
-    "inst_shares": 1726689910.0,
-    "inc_holders": 1991.0,
-    "dec_holders": 1237.0,
+    "inst_shares": 1726699031.0,
+    "inc_holders": 1992.0,
+    "dec_holders": 1236.0,
     "new_holders": 560.0,
     "soldout_holders": 142.0,
-    "net_shares": 90514285.0,
-    "net_pct": 5.242069492373417
+    "net_shares": 90526696.0,
+    "net_pct": 5.24276057232582
    },
    "fetched": "2026-12-08"
   },
@@ -1372,7 +1372,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 431468712669.0,
+    "market_cap": 444166764357.0,
     "target_1y": 245.0
    },
    "fetched": "2026-12-08"
@@ -1435,13 +1435,13 @@
   "institutional": {
    "value": {
     "inst_pct": 92.38,
-    "inst_shares": 958890113.0,
-    "inc_holders": 1350.0,
-    "dec_holders": 1131.0,
+    "inst_shares": 958891473.0,
+    "inc_holders": 1351.0,
+    "dec_holders": 1130.0,
     "new_holders": 364.0,
     "soldout_holders": 187.0,
-    "net_shares": 27278358.0,
-    "net_pct": 2.844784572306879
+    "net_shares": 27279813.0,
+    "net_pct": 2.844932275250298
    },
    "fetched": "2026-12-08"
   },
@@ -1457,8 +1457,8 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 87077820000.0,
-    "target_1y": 160.0
+    "market_cap": 89423700000.0,
+    "target_1y": 158.5
    },
    "fetched": "2026-12-08"
   },
@@ -1520,13 +1520,13 @@
   "institutional": {
    "value": {
     "inst_pct": 96.74,
-    "inst_shares": 770041198.0,
-    "inc_holders": 1365.0,
-    "dec_holders": 1417.0,
+    "inst_shares": 770034659.0,
+    "inc_holders": 1364.0,
+    "dec_holders": 1418.0,
     "new_holders": 409.0,
     "soldout_holders": 180.0,
-    "net_shares": -22575673.0,
-    "net_pct": -2.9317487244364298
+    "net_shares": -22595278.0,
+    "net_pct": -2.9343196096320128
    },
    "fetched": "2026-12-08"
   },
@@ -1542,8 +1542,8 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 144036200000.0,
-    "target_1y": 282.5
+    "market_cap": 145938640000.0,
+    "target_1y": 250.0
    },
    "fetched": "2026-12-08"
   },
@@ -1555,8 +1555,8 @@
   },
   "momentum": {
    "value": {
-    "eps_qtr_mean": 2.03,
-    "eps_rev_1m_pct": -12.121212121212132
+    "eps_qtr_mean": 2.07,
+    "eps_rev_1m_pct": -10.389610389610393
    },
    "fetched": "2026-12-08"
   }
@@ -1618,8 +1618,8 @@
   "insider": {
    "value": {
     "buys_3m": 0.0,
-    "sells_3m": 51.0,
-    "net_shares_3m": -1709119.0,
+    "sells_3m": 44.0,
+    "net_shares_3m": -1692922.0,
     "net_shares_12m": -6686170.0
    },
    "fetched": "2026-12-08"
@@ -1627,7 +1627,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 102001432000.0,
+    "market_cap": 106336386000.0,
     "target_1y": 440.0
    },
    "fetched": "2026-12-08"
@@ -1640,8 +1640,8 @@
   },
   "momentum": {
    "value": {
-    "eps_qtr_mean": -0.34,
-    "eps_rev_1m_pct": 0.0
+    "eps_qtr_mean": -0.3,
+    "eps_rev_1m_pct": -11.764705882352954
    },
    "fetched": "2026-12-08"
   }
@@ -1690,30 +1690,30 @@
   "institutional": {
    "value": {
     "inst_pct": 80.0,
-    "inst_shares": 1010670226.0,
-    "inc_holders": 1360.0,
-    "dec_holders": 1041.0,
+    "inst_shares": 1010669831.0,
+    "inc_holders": 1359.0,
+    "dec_holders": 1042.0,
     "new_holders": 295.0,
     "soldout_holders": 133.0,
-    "net_shares": 16110813.0,
-    "net_pct": 1.5940721894779555
+    "net_shares": 16108722.0,
+    "net_pct": 1.593865919996973
    },
    "fetched": "2026-12-08"
   },
   "insider": {
    "value": {
-    "buys_3m": 3.0,
-    "sells_3m": 34.0,
-    "net_shares_3m": -3279703.0,
-    "net_shares_12m": -10587305.0
+    "buys_3m": 2.0,
+    "sells_3m": 33.0,
+    "net_shares_3m": -3575339.0,
+    "net_shares_12m": -10887941.0
    },
    "fetched": "2026-12-08"
   },
   "summary": {
    "value": {
     "industry": "Computer Communications Equipment",
-    "market_cap": 246363455325.0,
-    "target_1y": 249.0
+    "market_cap": 244240939402.0,
+    "target_1y": 246.5
    },
    "fetched": "2026-12-08"
   },
@@ -1726,7 +1726,7 @@
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.19,
-    "eps_rev_1m_pct": 0.8474576271186418
+    "eps_rev_1m_pct": 0.0
    },
    "fetched": "2026-12-08"
   }
@@ -1775,21 +1775,21 @@
   "institutional": {
    "value": {
     "inst_pct": 83.71,
-    "inst_shares": 264046420.0,
-    "inc_holders": 1266.0,
-    "dec_holders": 1024.0,
+    "inst_shares": 264045606.0,
+    "inc_holders": 1265.0,
+    "dec_holders": 1025.0,
     "new_holders": 379.0,
     "soldout_holders": 111.0,
-    "net_shares": -7671736.0,
-    "net_pct": -2.9054497311495457
+    "net_shares": -7672928.0,
+    "net_pct": -2.905910125237986
    },
    "fetched": "2026-12-08"
   },
   "insider": {
    "value": {
     "buys_3m": 6.0,
-    "sells_3m": 83.0,
-    "net_shares_3m": -2007824.0,
+    "sells_3m": 74.0,
+    "net_shares_3m": -1636829.0,
     "net_shares_12m": -16005773.0
    },
    "fetched": "2026-12-08"
@@ -1797,8 +1797,8 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 219794109548.0,
-    "target_1y": 502.5
+    "market_cap": 217365336633.0,
+    "target_1y": 500.0
    },
    "fetched": "2026-12-08"
   },
@@ -1891,7 +1891,7 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 15359997651.0,
+    "market_cap": 14717250968.0,
     "target_1y": 43.5
    },
    "fetched": "2026-12-08"
@@ -1905,7 +1905,7 @@
   "momentum": {
    "value": {
     "eps_qtr_mean": 1.66,
-    "eps_rev_1m_pct": -1.1904761904761862
+    "eps_rev_1m_pct": 0.0
    },
    "fetched": "2026-12-08"
   }
@@ -1954,21 +1954,21 @@
   "institutional": {
    "value": {
     "inst_pct": 91.53,
-    "inst_shares": 352457940.0,
+    "inst_shares": 352458141.0,
     "inc_holders": 1110.0,
     "dec_holders": 1013.0,
     "new_holders": 199.0,
     "soldout_holders": 267.0,
-    "net_shares": -1244817.0,
-    "net_pct": -0.3531817158098354
+    "net_shares": -1245089.0,
+    "net_pct": -0.3532586866818888
    },
    "fetched": "2026-12-08"
   },
   "insider": {
    "value": {
     "buys_3m": 11.0,
-    "sells_3m": 4.0,
-    "net_shares_3m": -134159.0,
+    "sells_3m": 3.0,
+    "net_shares_3m": -15636.0,
     "net_shares_12m": -526608.0
    },
    "fetched": "2026-12-08"
@@ -1976,8 +1976,8 @@
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 69495704782.0,
-    "target_1y": 327.5
+    "market_cap": 68856504483.0,
+    "target_1y": 325.0
    },
    "fetched": "2026-12-08"
   },
@@ -2070,7 +2070,7 @@
   "summary": {
    "value": {
     "industry": "Electric Utilities: Central",
-    "market_cap": 86467563304.0,
+    "market_cap": 84389557045.0,
     "target_1y": 346.0
    },
    "fetched": "2026-12-08"
@@ -2149,7 +2149,7 @@
    },
    "DAKT": {
     "time": "after",
-    "eps_forecast": 0.31,
+    "eps_forecast": 0.28,
     "n_ests": 2.0,
     "last_year_eps": 0.35,
     "fiscal_q": "Oct/2026"
@@ -2181,13 +2181,6 @@
     "n_ests": 5.0,
     "last_year_eps": 1.08,
     "fiscal_q": "Sep/2026"
-   },
-   "MEI": {
-    "time": "tbd",
-    "eps_forecast": -0.32,
-    "n_ests": 1.0,
-    "last_year_eps": -0.19,
-    "fiscal_q": "Oct/2026"
    },
    "OXM": {
     "time": "after",
@@ -2226,8 +2219,8 @@
    },
    "ASYS": {
     "time": "after",
-    "eps_forecast": 0.12,
-    "n_ests": 1.0,
+    "eps_forecast": null,
+    "n_ests": null,
     "last_year_eps": 0.08,
     "fiscal_q": "Sep/2026"
    },
@@ -2273,18 +2266,18 @@
     "last_year_eps": 0.31,
     "fiscal_q": "Sep/2026"
    },
-   "SPWH": {
-    "time": "after",
-    "eps_forecast": 0.12,
-    "n_ests": 2.0,
-    "last_year_eps": 0.08,
-    "fiscal_q": "Oct/2026"
-   },
    "NTRB": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 5.0,
     "last_year_eps": -0.32,
+    "fiscal_q": "Oct/2026"
+   },
+   "SPWH": {
+    "time": "after",
+    "eps_forecast": 0.12,
+    "n_ests": 2.0,
+    "last_year_eps": 0.08,
     "fiscal_q": "Oct/2026"
    },
    "SJ": {
@@ -2295,24 +2288,24 @@
     "fiscal_q": "Sep/2026"
    },
    "CULP": {
-    "time": "tbd",
+    "time": "after",
     "eps_forecast": -0.02,
     "n_ests": 1.0,
     "last_year_eps": -0.3,
     "fiscal_q": "Oct/2026"
-   },
-   "DLHC": {
-    "time": "after",
-    "eps_forecast": -0.28,
-    "n_ests": 1.0,
-    "last_year_eps": -0.06,
-    "fiscal_q": "Sep/2026"
    },
    "AACG": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 5.0,
     "last_year_eps": 0.02,
+    "fiscal_q": "Sep/2026"
+   },
+   "DLHC": {
+    "time": "after",
+    "eps_forecast": -0.28,
+    "n_ests": 1.0,
+    "last_year_eps": -0.06,
     "fiscal_q": "Sep/2026"
    },
    "BRLS": {
@@ -2336,18 +2329,18 @@
     "last_year_eps": -2.7,
     "fiscal_q": "Sep/2026"
    },
-   "REBN": {
-    "time": "tbd",
-    "eps_forecast": null,
-    "n_ests": 5.0,
-    "last_year_eps": -0.68,
-    "fiscal_q": "Sep/2026"
-   },
    "ALAR": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 5.0,
     "last_year_eps": 0.19,
+    "fiscal_q": "Sep/2026"
+   },
+   "REBN": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 5.0,
+    "last_year_eps": -0.68,
     "fiscal_q": "Sep/2026"
    },
    "EOCN": {
@@ -2357,18 +2350,18 @@
     "last_year_eps": -2.64,
     "fiscal_q": "Sep/2026"
    },
-   "BRTX": {
-    "time": "tbd",
-    "eps_forecast": -2.6,
-    "n_ests": 1.0,
-    "last_year_eps": -7.6,
-    "fiscal_q": "Sep/2026"
-   },
    "EDVA": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 5.0,
     "last_year_eps": -18.04,
+    "fiscal_q": "Sep/2026"
+   },
+   "BRTX": {
+    "time": "tbd",
+    "eps_forecast": -2.6,
+    "n_ests": 1.0,
+    "last_year_eps": -7.6,
     "fiscal_q": "Sep/2026"
    },
    "AEXA": {
@@ -2664,6 +2657,20 @@
     "last_year_eps": -0.62,
     "fiscal_q": "Oct/2026"
    },
+   "CURR": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 2.0,
+    "last_year_eps": 0.05,
+    "fiscal_q": "Sep/2026"
+   },
+   "HTT": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 2.0,
+    "last_year_eps": 0.35,
+    "fiscal_q": "Sep/2026"
+   },
    "PLAY": {
     "time": "after",
     "eps_forecast": -1.46,
@@ -2671,18 +2678,53 @@
     "last_year_eps": -1.14,
     "fiscal_q": "Oct/2026"
    },
-   "VIRC": {
+   "AIV": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 2.0,
-    "last_year_eps": -0.08,
-    "fiscal_q": "Oct/2026"
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   },
+   "GDEV": {
+    "time": "tbd",
+    "eps_forecast": 1.33,
+    "n_ests": 1.0,
+    "last_year_eps": 1.32,
+    "fiscal_q": "Sep/2026"
+   },
+   "LOT": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": null,
+    "last_year_eps": -0.1,
+    "fiscal_q": "Sep/2026"
+   },
+   "CBAT": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": null,
+    "last_year_eps": 0.03,
+    "fiscal_q": "Sep/2026"
    },
    "COE": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 2.0,
     "last_year_eps": -0.8,
+    "fiscal_q": "Sep/2026"
+   },
+   "GDC": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 2.0,
+    "last_year_eps": 40.0,
+    "fiscal_q": "Sep/2026"
+   },
+   "IPST": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 2.0,
+    "last_year_eps": 1.0,
     "fiscal_q": "Sep/2026"
    }
   },
@@ -2710,8 +2752,8 @@
    },
    "NKE": {
     "time": "after",
-    "eps_forecast": 0.34,
-    "n_ests": 12.0,
+    "eps_forecast": 0.36,
+    "n_ests": 11.0,
     "last_year_eps": 0.53,
     "fiscal_q": "Nov/2026"
    },
@@ -2725,7 +2767,7 @@
    "HEI.A": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": 1.33,
     "fiscal_q": "Oct/2026"
    },
@@ -2792,6 +2834,13 @@
     "last_year_eps": 2.57,
     "fiscal_q": "Nov/2026"
    },
+   "ARQQ": {
+    "time": "pre",
+    "eps_forecast": null,
+    "n_ests": null,
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   },
    "IA": {
     "time": "pre",
     "eps_forecast": 0.27,
@@ -2799,10 +2848,17 @@
     "last_year_eps": 0.34,
     "fiscal_q": "Sep/2026"
    },
+   "FWDI": {
+    "time": "after",
+    "eps_forecast": 0.02,
+    "n_ests": 1.0,
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   },
    "UXIN": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": -0.03,
     "fiscal_q": "Sep/2026"
    },
@@ -2859,7 +2915,7 @@
    },
    "GS": {
     "time": "tbd",
-    "eps_forecast": 15.53,
+    "eps_forecast": 15.38,
     "n_ests": 8.0,
     "last_year_eps": 14.01,
     "fiscal_q": "Dec/2026"
@@ -2936,18 +2992,18 @@
     "last_year_eps": 4.14,
     "fiscal_q": "Dec/2026"
    },
-   "TSLA": {
-    "time": "tbd",
-    "eps_forecast": 0.24,
-    "n_ests": 11.0,
-    "last_year_eps": 0.31,
-    "fiscal_q": "Dec/2026"
-   },
    "META": {
     "time": "tbd",
     "eps_forecast": 8.14,
     "n_ests": 11.0,
     "last_year_eps": 8.88,
+    "fiscal_q": "Dec/2026"
+   },
+   "TSLA": {
+    "time": "tbd",
+    "eps_forecast": 0.24,
+    "n_ests": 11.0,
+    "last_year_eps": 0.31,
     "fiscal_q": "Dec/2026"
    },
    "ASML": {
@@ -3006,18 +3062,18 @@
     "last_year_eps": 4.67,
     "fiscal_q": "Dec/2026"
    },
-   "SCCO": {
-    "time": "tbd",
-    "eps_forecast": 2.17,
-    "n_ests": 2.0,
-    "last_year_eps": 1.56,
-    "fiscal_q": "Dec/2026"
-   },
    "ADP": {
     "time": "tbd",
     "eps_forecast": 2.91,
     "n_ests": 5.0,
     "last_year_eps": 2.62,
+    "fiscal_q": "Dec/2026"
+   },
+   "SCCO": {
+    "time": "tbd",
+    "eps_forecast": 2.17,
+    "n_ests": 2.0,
+    "last_year_eps": 1.56,
     "fiscal_q": "Dec/2026"
    },
    "SBUX": {
@@ -3034,18 +3090,18 @@
     "last_year_eps": 4.17,
     "fiscal_q": "Dec/2026"
    },
-   "GLW": {
-    "time": "tbd",
-    "eps_forecast": 0.98,
-    "n_ests": 5.0,
-    "last_year_eps": 0.72,
-    "fiscal_q": "Dec/2026"
-   },
    "WM": {
     "time": "tbd",
     "eps_forecast": 2.06,
     "n_ests": 10.0,
     "last_year_eps": 1.93,
+    "fiscal_q": "Dec/2026"
+   },
+   "GLW": {
+    "time": "tbd",
+    "eps_forecast": 0.98,
+    "n_ests": 5.0,
+    "last_year_eps": 0.72,
     "fiscal_q": "Dec/2026"
    },
    "NOW": {
@@ -3092,7 +3148,7 @@
    },
    "TEVA": {
     "time": "tbd",
-    "eps_forecast": 0.67,
+    "eps_forecast": 0.66,
     "n_ests": 5.0,
     "last_year_eps": 0.93,
     "fiscal_q": "Dec/2026"
@@ -3125,11 +3181,11 @@
     "last_year_eps": 1.8,
     "fiscal_q": "Dec/2026"
    },
-   "ARXS": {
+   "LVS": {
     "time": "tbd",
-    "eps_forecast": 0.22,
-    "n_ests": 4.0,
-    "last_year_eps": null,
+    "eps_forecast": 0.75,
+    "n_ests": 8.0,
+    "last_year_eps": 0.85,
     "fiscal_q": "Dec/2026"
    },
    "LUV": {
@@ -3139,11 +3195,11 @@
     "last_year_eps": 0.58,
     "fiscal_q": "Dec/2026"
    },
-   "LVS": {
+   "ARXS": {
     "time": "tbd",
-    "eps_forecast": 0.75,
-    "n_ests": 8.0,
-    "last_year_eps": 0.85,
+    "eps_forecast": 0.22,
+    "n_ests": 4.0,
+    "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
    "GIB": {
@@ -3167,18 +3223,18 @@
     "last_year_eps": 121.54,
     "fiscal_q": "Dec/2026"
    },
-   "TXT": {
-    "time": "tbd",
-    "eps_forecast": 1.81,
-    "n_ests": 2.0,
-    "last_year_eps": 1.73,
-    "fiscal_q": "Dec/2026"
-   },
    "FICO": {
     "time": "tbd",
     "eps_forecast": 8.42,
     "n_ests": 4.0,
     "last_year_eps": 5.48,
+    "fiscal_q": "Dec/2026"
+   },
+   "TXT": {
+    "time": "tbd",
+    "eps_forecast": 1.81,
+    "n_ests": 2.0,
+    "last_year_eps": 1.73,
     "fiscal_q": "Dec/2026"
    },
    "NLY": {
@@ -3258,6 +3314,13 @@
     "last_year_eps": 1.46,
     "fiscal_q": "Dec/2026"
    },
+   "AXS": {
+    "time": "tbd",
+    "eps_forecast": 3.08,
+    "n_ests": 3.0,
+    "last_year_eps": 3.25,
+    "fiscal_q": "Dec/2026"
+   },
    "VFC": {
     "time": "tbd",
     "eps_forecast": 0.64,
@@ -3270,13 +3333,6 @@
     "eps_forecast": 0.46,
     "n_ests": 4.0,
     "last_year_eps": 0.16,
-    "fiscal_q": "Dec/2026"
-   },
-   "AXS": {
-    "time": "tbd",
-    "eps_forecast": 3.08,
-    "n_ests": 3.0,
-    "last_year_eps": 3.25,
     "fiscal_q": "Dec/2026"
    },
    "EDU": {
@@ -3372,7 +3428,7 @@
    },
    "SLG": {
     "time": "tbd",
-    "eps_forecast": 2.21,
+    "eps_forecast": 2.37,
     "n_ests": 5.0,
     "last_year_eps": 1.13,
     "fiscal_q": "Dec/2026"
@@ -3426,13 +3482,6 @@
     "last_year_eps": 0.79,
     "fiscal_q": "Dec/2026"
    },
-   "LBRT": {
-    "time": "tbd",
-    "eps_forecast": -0.02,
-    "n_ests": 5.0,
-    "last_year_eps": 0.05,
-    "fiscal_q": "Dec/2026"
-   },
    "MBIN": {
     "time": "tbd",
     "eps_forecast": 1.41,
@@ -3440,11 +3489,11 @@
     "last_year_eps": 1.28,
     "fiscal_q": "Dec/2026"
    },
-   "CALX": {
+   "LBRT": {
     "time": "tbd",
-    "eps_forecast": 0.18,
-    "n_ests": 3.0,
-    "last_year_eps": 0.1,
+    "eps_forecast": -0.02,
+    "n_ests": 5.0,
+    "last_year_eps": 0.05,
     "fiscal_q": "Dec/2026"
    },
    "TOP": {
@@ -3452,6 +3501,13 @@
     "eps_forecast": null,
     "n_ests": 4.0,
     "last_year_eps": null,
+    "fiscal_q": "Dec/2026"
+   },
+   "CALX": {
+    "time": "tbd",
+    "eps_forecast": 0.18,
+    "n_ests": 3.0,
+    "last_year_eps": 0.1,
     "fiscal_q": "Dec/2026"
    },
    "HAPN": {
@@ -3470,7 +3526,7 @@
    },
    "WHR": {
     "time": "tbd",
-    "eps_forecast": -0.38,
+    "eps_forecast": -0.43,
     "n_ests": 3.0,
     "last_year_eps": 1.1,
     "fiscal_q": "Dec/2026"
@@ -3482,18 +3538,18 @@
     "last_year_eps": 1.59,
     "fiscal_q": "Dec/2026"
    },
-   "CMPR": {
-    "time": "tbd",
-    "eps_forecast": 1.27,
-    "n_ests": 2.0,
-    "last_year_eps": 1.95,
-    "fiscal_q": "Dec/2026"
-   },
    "CNMD": {
     "time": "tbd",
     "eps_forecast": 1.27,
     "n_ests": 3.0,
     "last_year_eps": 1.43,
+    "fiscal_q": "Dec/2026"
+   },
+   "CMPR": {
+    "time": "tbd",
+    "eps_forecast": 1.27,
+    "n_ests": 2.0,
+    "last_year_eps": 1.95,
     "fiscal_q": "Dec/2026"
    },
    "UVSP": {
@@ -3587,18 +3643,18 @@
     "last_year_eps": 0.79,
     "fiscal_q": "Dec/2026"
    },
-   "FDBC": {
-    "time": "tbd",
-    "eps_forecast": null,
-    "n_ests": 5.0,
-    "last_year_eps": 1.37,
-    "fiscal_q": "Dec/2026"
-   },
    "ETD": {
     "time": "tbd",
     "eps_forecast": 0.25,
     "n_ests": 1.0,
     "last_year_eps": 0.44,
+    "fiscal_q": "Dec/2026"
+   },
+   "FDBC": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 5.0,
+    "last_year_eps": 1.37,
     "fiscal_q": "Dec/2026"
    },
    "CBNA": {
@@ -3608,18 +3664,18 @@
     "last_year_eps": 0.81,
     "fiscal_q": "Dec/2026"
    },
-   "WSBF": {
-    "time": "tbd",
-    "eps_forecast": null,
-    "n_ests": 5.0,
-    "last_year_eps": 0.44,
-    "fiscal_q": "Dec/2026"
-   },
    "JMSB": {
     "time": "tbd",
     "eps_forecast": 0.51,
     "n_ests": 1.0,
     "last_year_eps": 0.42,
+    "fiscal_q": "Dec/2026"
+   },
+   "WSBF": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 5.0,
+    "last_year_eps": 0.44,
     "fiscal_q": "Dec/2026"
    },
    "HWBK": {
@@ -3636,18 +3692,18 @@
     "last_year_eps": 0.69,
     "fiscal_q": "Dec/2026"
    },
-   "MNRO": {
-    "time": "tbd",
-    "eps_forecast": -0.17,
-    "n_ests": 1.0,
-    "last_year_eps": 0.16,
-    "fiscal_q": "Dec/2026"
-   },
    "GBFH": {
     "time": "tbd",
     "eps_forecast": 0.35,
     "n_ests": 2.0,
     "last_year_eps": 0.52,
+    "fiscal_q": "Dec/2026"
+   },
+   "MNRO": {
+    "time": "tbd",
+    "eps_forecast": -0.17,
+    "n_ests": 1.0,
+    "last_year_eps": 0.16,
     "fiscal_q": "Dec/2026"
    },
    "LARK": {
@@ -3657,18 +3713,18 @@
     "last_year_eps": 0.73,
     "fiscal_q": "Dec/2026"
    },
-   "SRBK": {
-    "time": "tbd",
-    "eps_forecast": null,
-    "n_ests": 5.0,
-    "last_year_eps": 0.09,
-    "fiscal_q": "Dec/2026"
-   },
    "WSBK": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 4.0,
     "last_year_eps": 0.12,
+    "fiscal_q": "Dec/2026"
+   },
+   "SRBK": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 5.0,
+    "last_year_eps": 0.09,
     "fiscal_q": "Dec/2026"
    },
    "TP": {
@@ -3706,13 +3762,6 @@
     "last_year_eps": 0.15,
     "fiscal_q": "Oct/2026"
    },
-   "UPC": {
-    "time": "tbd",
-    "eps_forecast": null,
-    "n_ests": 5.0,
-    "last_year_eps": null,
-    "fiscal_q": "Sep/2026"
-   },
    "GLXG": {
     "time": "tbd",
     "eps_forecast": null,
@@ -3720,10 +3769,271 @@
     "last_year_eps": null,
     "fiscal_q": "Sep/2026"
    },
+   "UPC": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 5.0,
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   },
    "EEIQ": {
     "time": "tbd",
     "eps_forecast": null,
     "n_ests": 5.0,
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   }
+  },
+  "2027-02-01": {
+   "PLTR": {
+    "time": "tbd",
+    "eps_forecast": 0.41,
+    "n_ests": 11.0,
+    "last_year_eps": 0.24,
+    "fiscal_q": "Dec/2026"
+   },
+   "DIS": {
+    "time": "tbd",
+    "eps_forecast": 2.05,
+    "n_ests": 8.0,
+    "last_year_eps": 1.63,
+    "fiscal_q": "Dec/2026"
+   },
+   "MFG": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": null,
+    "last_year_eps": 0.16,
+    "fiscal_q": "Dec/2026"
+   },
+   "SPG": {
+    "time": "tbd",
+    "eps_forecast": 3.6,
+    "n_ests": 6.0,
+    "last_year_eps": 3.49,
+    "fiscal_q": "Dec/2026"
+   },
+   "NXPI": {
+    "time": "tbd",
+    "eps_forecast": 4.03,
+    "n_ests": 8.0,
+    "last_year_eps": 3.01,
+    "fiscal_q": "Dec/2026"
+   },
+   "IDXX": {
+    "time": "tbd",
+    "eps_forecast": 3.3,
+    "n_ests": 6.0,
+    "last_year_eps": 3.08,
+    "fiscal_q": "Dec/2026"
+   },
+   "TER": {
+    "time": "tbd",
+    "eps_forecast": 2.12,
+    "n_ests": 6.0,
+    "last_year_eps": 1.8,
+    "fiscal_q": "Dec/2026"
+   },
+   "TSN": {
+    "time": "tbd",
+    "eps_forecast": 0.94,
+    "n_ests": 4.0,
+    "last_year_eps": 0.97,
+    "fiscal_q": "Dec/2026"
+   },
+   "WWD": {
+    "time": "tbd",
+    "eps_forecast": 2.29,
+    "n_ests": 3.0,
+    "last_year_eps": 2.17,
+    "fiscal_q": "Dec/2026"
+   },
+   "RVTY": {
+    "time": "tbd",
+    "eps_forecast": 1.6,
+    "n_ests": 7.0,
+    "last_year_eps": 1.7,
+    "fiscal_q": "Dec/2026"
+   },
+   "PS": {
+    "time": "tbd",
+    "eps_forecast": 0.13,
+    "n_ests": 4.0,
+    "last_year_eps": null,
+    "fiscal_q": "Dec/2026"
+   },
+   "DOC": {
+    "time": "tbd",
+    "eps_forecast": 0.43,
+    "n_ests": 5.0,
+    "last_year_eps": 0.47,
+    "fiscal_q": "Dec/2026"
+   },
+   "JAN": {
+    "time": "tbd",
+    "eps_forecast": 0.27,
+    "n_ests": null,
+    "last_year_eps": null,
+    "fiscal_q": "Dec/2026"
+   },
+   "FN": {
+    "time": "tbd",
+    "eps_forecast": 4.62,
+    "n_ests": 3.0,
+    "last_year_eps": 3.12,
+    "fiscal_q": "Dec/2026"
+   },
+   "DVA": {
+    "time": "tbd",
+    "eps_forecast": 4.27,
+    "n_ests": 2.0,
+    "last_year_eps": 3.4,
+    "fiscal_q": "Dec/2026"
+   },
+   "RMBS": {
+    "time": "tbd",
+    "eps_forecast": 0.74,
+    "n_ests": 1.0,
+    "last_year_eps": 0.59,
+    "fiscal_q": "Dec/2026"
+   },
+   "APTV": {
+    "time": "tbd",
+    "eps_forecast": 1.38,
+    "n_ests": 7.0,
+    "last_year_eps": 1.86,
+    "fiscal_q": "Dec/2026"
+   },
+   "TWST": {
+    "time": "tbd",
+    "eps_forecast": -0.35,
+    "n_ests": 1.0,
+    "last_year_eps": -0.5,
+    "fiscal_q": "Dec/2026"
+   },
+   "NJR": {
+    "time": "tbd",
+    "eps_forecast": 1.2,
+    "n_ests": 4.0,
+    "last_year_eps": 1.17,
+    "fiscal_q": "Dec/2026"
+   },
+   "MTG": {
+    "time": "tbd",
+    "eps_forecast": 0.8,
+    "n_ests": 2.0,
+    "last_year_eps": 0.75,
+    "fiscal_q": "Dec/2026"
+   },
+   "HESM": {
+    "time": "tbd",
+    "eps_forecast": 1.11,
+    "n_ests": 3.0,
+    "last_year_eps": 0.72,
+    "fiscal_q": "Dec/2026"
+   },
+   "ASH": {
+    "time": "tbd",
+    "eps_forecast": 0.52,
+    "n_ests": 5.0,
+    "last_year_eps": 0.26,
+    "fiscal_q": "Dec/2026"
+   },
+   "USLM": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": null,
+    "last_year_eps": 1.06,
+    "fiscal_q": "Dec/2026"
+   },
+   "ARLP": {
+    "time": "tbd",
+    "eps_forecast": 0.8,
+    "n_ests": 2.0,
+    "last_year_eps": 0.75,
+    "fiscal_q": "Dec/2026"
+   },
+   "CLBK": {
+    "time": "tbd",
+    "eps_forecast": 0.17,
+    "n_ests": 2.0,
+    "last_year_eps": 0.07,
+    "fiscal_q": "Dec/2026"
+   },
+   "SIND": {
+    "time": "tbd",
+    "eps_forecast": -0.09,
+    "n_ests": null,
+    "last_year_eps": null,
+    "fiscal_q": "Dec/2026"
+   },
+   "CSWC": {
+    "time": "tbd",
+    "eps_forecast": 0.56,
+    "n_ests": 3.0,
+    "last_year_eps": 0.64,
+    "fiscal_q": "Dec/2026"
+   },
+   "NSSC": {
+    "time": "tbd",
+    "eps_forecast": 0.38,
+    "n_ests": 1.0,
+    "last_year_eps": 0.38,
+    "fiscal_q": "Dec/2026"
+   },
+   "SPTX": {
+    "time": "tbd",
+    "eps_forecast": -0.58,
+    "n_ests": null,
+    "last_year_eps": null,
+    "fiscal_q": "Dec/2026"
+   },
+   "KFRC": {
+    "time": "tbd",
+    "eps_forecast": 0.66,
+    "n_ests": 1.0,
+    "last_year_eps": 0.43,
+    "fiscal_q": "Dec/2026"
+   },
+   "BSRR": {
+    "time": "tbd",
+    "eps_forecast": 0.95,
+    "n_ests": 4.0,
+    "last_year_eps": 0.97,
+    "fiscal_q": "Dec/2026"
+   },
+   "FLXS": {
+    "time": "tbd",
+    "eps_forecast": 1.4,
+    "n_ests": 1.0,
+    "last_year_eps": 1.18,
+    "fiscal_q": "Dec/2026"
+   },
+   "OPHC": {
+    "time": "tbd",
+    "eps_forecast": 0.29,
+    "n_ests": 3.0,
+    "last_year_eps": 0.21,
+    "fiscal_q": "Dec/2026"
+   },
+   "FATN": {
+    "time": "tbd",
+    "eps_forecast": 0.05,
+    "n_ests": 3.0,
+    "last_year_eps": 0.02,
+    "fiscal_q": "Dec/2026"
+   },
+   "VIVO": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 4.0,
+    "last_year_eps": null,
+    "fiscal_q": "Sep/2026"
+   },
+   "GMEX": {
+    "time": "tbd",
+    "eps_forecast": null,
+    "n_ests": 4.0,
     "last_year_eps": null,
     "fiscal_q": "Sep/2026"
    }
