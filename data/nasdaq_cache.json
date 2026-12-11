@@ -42,7 +42,7 @@
   },
   "institutional": {
    "value": {
-    "inst_pct": 79.82,
+    "inst_pct": 80.16,
     "inst_shares": 19237337811.0,
     "inc_holders": 3352.0,
     "dec_holders": 2645.0,
@@ -74,7 +74,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 2991292000000.0,
+    "market_cap": 3054916000000.0,
     "target_1y": 225.0
    },
    "fetched": "2026-12-11"
@@ -152,7 +152,7 @@
     "buys_3m": 1.0,
     "sells_3m": 15.0,
     "net_shares_3m": -154767.0,
-    "net_shares_12m": -1779424.0
+    "net_shares_12m": -1779919.0
    },
    "fetched": "2026-12-11"
   },
@@ -168,7 +168,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 662030108347.0,
+    "market_cap": 682783766735.0,
     "target_1y": 650.0
    },
    "fetched": "2026-12-11"
@@ -262,8 +262,8 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1511474424155.0,
-    "target_1y": 507.5
+    "market_cap": 1553768784759.0,
+    "target_1y": 500.0
    },
    "fetched": "2026-12-11"
   },
@@ -347,7 +347,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 1662586012026.0,
+    "market_cap": 1679390287915.0,
     "target_1y": 560.0
    },
    "fetched": "2026-12-11"
@@ -441,7 +441,7 @@
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 477285819629.0,
+    "market_cap": 486632198006.0,
     "target_1y": 2225.0
    },
    "fetched": "2026-12-11"
@@ -535,7 +535,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 796367827432.0,
+    "market_cap": 819957324483.0,
     "target_1y": 1500.0
    },
    "fetched": "2026-12-11"
@@ -629,7 +629,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 158044126580.0,
+    "market_cap": 162864296871.0,
     "target_1y": 255.0
    },
    "fetched": "2026-12-11"
@@ -723,7 +723,7 @@
   "summary": {
    "value": {
     "industry": "Semiconductors",
-    "market_cap": 124887718308.0,
+    "market_cap": 128409269187.0,
     "target_1y": 245.0
    },
    "fetched": "2026-12-11"
@@ -817,7 +817,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 3253564357122.0,
+    "market_cap": 3267261230354.0,
     "target_1y": 630.0
    },
    "fetched": "2026-12-11"
@@ -911,7 +911,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 3296881980000.0,
+    "market_cap": 3323129670000.0,
     "target_1y": 387.0
    },
    "fetched": "2026-12-11"
@@ -1005,7 +1005,7 @@
   "summary": {
    "value": {
     "industry": "Catalog/Specialty Distribution",
-    "market_cap": 2689227496702.0,
+    "market_cap": 2701224673653.0,
     "target_1y": 330.0
    },
    "fetched": "2026-12-11"
@@ -1099,7 +1099,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Programming, Data Processing",
-    "market_cap": 1635176404719.0,
+    "market_cap": 1642972940541.0,
     "target_1y": 850.0
    },
    "fetched": "2026-12-11"
@@ -1193,7 +1193,7 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 4982906461961.0,
+    "market_cap": 4967098354382.0,
     "target_1y": 360.0
    },
    "fetched": "2026-12-11"
@@ -1278,7 +1278,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 285168542160.0,
+    "market_cap": 292939543680.0,
     "target_1y": 225.0
    },
    "fetched": "2026-12-11"
@@ -1372,7 +1372,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 426071438327.0,
+    "market_cap": 432432511659.0,
     "target_1y": 245.0
    },
    "fetched": "2026-12-11"
@@ -1457,7 +1457,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 82126560000.0,
+    "market_cap": 82749360000.0,
     "target_1y": 158.5
    },
    "fetched": "2026-12-11"
@@ -1542,7 +1542,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 133728000000.0,
+    "market_cap": 134126000000.0,
     "target_1y": 250.0
    },
    "fetched": "2026-12-11"
@@ -1627,7 +1627,7 @@
   "summary": {
    "value": {
     "industry": "Computer Software: Prepackaged Software",
-    "market_cap": 98161596000.0,
+    "market_cap": 99239314720.0,
     "target_1y": 440.0
    },
    "fetched": "2026-12-11"
@@ -1712,7 +1712,7 @@
   "summary": {
    "value": {
     "industry": "Computer Communications Equipment",
-    "market_cap": 237680722778.0,
+    "market_cap": 236546819182.0,
     "target_1y": 246.5
    },
    "fetched": "2026-12-11"
@@ -1797,7 +1797,7 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 190613778866.0,
+    "market_cap": 195651918655.0,
     "target_1y": 500.0
    },
    "fetched": "2026-12-11"
@@ -1891,7 +1891,7 @@
   "summary": {
    "value": {
     "industry": "Computer Manufacturing",
-    "market_cap": 14489817527.0,
+    "market_cap": 14839208031.0,
     "target_1y": 43.5
    },
    "fetched": "2026-12-11"
@@ -1976,7 +1976,7 @@
   "summary": {
    "value": {
     "industry": "Industrial Machinery/Components",
-    "market_cap": 64493769913.0,
+    "market_cap": 66149529724.0,
     "target_1y": 325.0
    },
    "fetched": "2026-12-11"
@@ -2070,7 +2070,7 @@
   "summary": {
    "value": {
     "industry": "Electric Utilities: Central",
-    "market_cap": 81432529526.0,
+    "market_cap": 82174423470.0,
     "target_1y": 346.0
    },
    "fetched": "2026-12-11"
