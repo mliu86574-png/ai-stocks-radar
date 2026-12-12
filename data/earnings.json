@@ -2,7 +2,7 @@
  {
   "symbol": "ORCL",
   "next_date": "2026-12-14",
-  "days": 3,
+  "days": 2,
   "estimated": false,
   "time": "after",
   "eps_forecast": 1.56,
@@ -53,10 +53,10 @@
  {
   "symbol": "MU",
   "next_date": "2026-12-17",
-  "days": 6,
+  "days": 5,
   "estimated": false,
   "time": "after",
-  "eps_forecast": 37.95,
+  "eps_forecast": 38.01,
   "n_ests": 8.0,
   "last_year_eps": 4.61,
   "fiscal_q": "Nov/2026",
@@ -98,13 +98,13 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": 0.052728710783034316,
-  "eps_qtr_mean": 37.95
+  "eps_rev_1m_pct": 0.21091484313207065,
+  "eps_qtr_mean": 38.01
  },
  {
   "symbol": "TSM",
   "next_date": "2027-01-21",
-  "days": 41,
+  "days": 40,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 5.17,
@@ -149,13 +149,13 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": -0.9578544061302652,
+  "eps_rev_1m_pct": 0.0,
   "eps_qtr_mean": 5.17
  },
  {
   "symbol": "ASML",
   "next_date": "2027-01-27",
-  "days": 47,
+  "days": 46,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 17.08,
@@ -206,7 +206,7 @@
  {
   "symbol": "META",
   "next_date": "2027-01-27",
-  "days": 47,
+  "days": 46,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 8.12,
@@ -257,7 +257,7 @@
  {
   "symbol": "MSFT",
   "next_date": "2027-01-27",
-  "days": 47,
+  "days": 46,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 4.86,
@@ -308,7 +308,7 @@
  {
   "symbol": "NOW",
   "next_date": "2027-01-27",
-  "days": 47,
+  "days": 46,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 0.62,
@@ -359,7 +359,7 @@
  {
   "symbol": "PLTR",
   "next_date": "2027-02-01",
-  "days": 52,
+  "days": 51,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 0.41,
@@ -410,7 +410,7 @@
  {
   "symbol": "AMD",
   "next_date": "2027-02-02",
-  "days": 53,
+  "days": 52,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 2.59,
@@ -461,7 +461,7 @@
  {
   "symbol": "SMCI",
   "next_date": "2027-02-02",
-  "days": 53,
+  "days": 52,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 1.66,
@@ -512,7 +512,7 @@
  {
   "symbol": "ARM",
   "next_date": "2027-02-03",
-  "days": 54,
+  "days": 53,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 0.29,
@@ -563,7 +563,7 @@
  {
   "symbol": "GOOGL",
   "next_date": "2027-02-03",
-  "days": 54,
+  "days": 53,
   "estimated": true,
   "time": "tbd",
   "eps_forecast": 3.11,
@@ -613,9 +613,14 @@
  },
  {
   "symbol": "AAPL",
-  "next_date": null,
-  "days": null,
-  "estimated": false,
+  "next_date": "2027-02-04",
+  "days": 54,
+  "estimated": true,
+  "time": "tbd",
+  "eps_forecast": 2.94,
+  "n_ests": 10.0,
+  "last_year_eps": 2.84,
+  "fiscal_q": "Dec/2026",
   "avg_move": 4.306850796241224,
   "beats": 4,
   "n_hist": 4,
@@ -659,9 +664,14 @@
  },
  {
   "symbol": "AMZN",
-  "next_date": null,
-  "days": null,
-  "estimated": false,
+  "next_date": "2027-02-04",
+  "days": 54,
+  "estimated": true,
+  "time": "tbd",
+  "eps_forecast": 2.47,
+  "n_ests": 14.0,
+  "last_year_eps": 1.95,
+  "fiscal_q": "Dec/2026",
   "avg_move": 9.303620649951903,
   "beats": 1,
   "n_hist": 4,
@@ -845,8 +855,8 @@
    }
   ],
   "recent": null,
-  "eps_rev_1m_pct": -8.881578947368418,
-  "eps_qtr_mean": 2.77
+  "eps_rev_1m_pct": -9.999999999999998,
+  "eps_qtr_mean": 2.61
  },
  {
   "symbol": "CRM",
