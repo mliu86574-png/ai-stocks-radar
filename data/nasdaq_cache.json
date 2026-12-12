@@ -152,7 +152,7 @@
     "buys_3m": 1.0,
     "sells_3m": 15.0,
     "net_shares_3m": -154767.0,
-    "net_shares_12m": -1779424.0
+    "net_shares_12m": -1654424.0
    },
    "fetched": "2026-12-12"
   },
@@ -1618,9 +1618,9 @@
   "insider": {
    "value": {
     "buys_3m": 0.0,
-    "sells_3m": 45.0,
-    "net_shares_3m": -1763027.0,
-    "net_shares_12m": -6814284.0
+    "sells_3m": 54.0,
+    "net_shares_3m": -1783333.0,
+    "net_shares_12m": -6834590.0
    },
    "fetched": "2026-12-12"
   },
@@ -1702,8 +1702,8 @@
   },
   "insider": {
    "value": {
-    "buys_3m": 1.0,
-    "sells_3m": 35.0,
+    "buys_3m": 2.0,
+    "sells_3m": 36.0,
     "net_shares_3m": -5202168.0,
     "net_shares_12m": -12514770.0
    },
@@ -2399,7 +2399,7 @@
    "ARQQ": {
     "time": "pre",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": null,
     "fiscal_q": "Sep/2026"
    },
@@ -2427,7 +2427,7 @@
    "ICG": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": 0.17,
     "fiscal_q": "Sep/2026"
    },
@@ -2441,14 +2441,14 @@
    "LFS": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": 0.05,
     "fiscal_q": "Sep/2026"
    },
    "SHPH": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": -10.5,
     "fiscal_q": "Sep/2026"
    },
@@ -2462,14 +2462,14 @@
    "DTSS": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": -0.02,
     "fiscal_q": "Sep/2026"
    },
    "PRT": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": null,
     "last_year_eps": 0.09,
     "fiscal_q": "Sep/2026"
    },
@@ -2569,7 +2569,7 @@
    "WABC": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 1.0,
+    "n_ests": 7.0,
     "last_year_eps": 1.12,
     "fiscal_q": "Dec/2026"
    },
@@ -3490,7 +3490,7 @@
    "JAN": {
     "time": "tbd",
     "eps_forecast": 0.26,
-    "n_ests": 4.0,
+    "n_ests": null,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -3560,7 +3560,7 @@
    "USLM": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 4.0,
+    "n_ests": null,
     "last_year_eps": 1.06,
     "fiscal_q": "Dec/2026"
    },
@@ -3588,7 +3588,7 @@
    "SIND": {
     "time": "tbd",
     "eps_forecast": -0.09,
-    "n_ests": 4.0,
+    "n_ests": null,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -3602,7 +3602,7 @@
    "SPTX": {
     "time": "tbd",
     "eps_forecast": -0.58,
-    "n_ests": 4.0,
+    "n_ests": null,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -3968,7 +3968,7 @@
    "MLI": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": 0.69,
     "fiscal_q": "Dec/2026"
    },
@@ -4073,7 +4073,7 @@
    "VSNT": {
     "time": "tbd",
     "eps_forecast": 0.26,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -4115,7 +4115,7 @@
    "CRVL": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": 0.47,
     "fiscal_q": "Dec/2026"
    },
@@ -4192,14 +4192,14 @@
    "MZTI": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": 2.2,
     "fiscal_q": "Dec/2026"
    },
    "EROK": {
     "time": "tbd",
     "eps_forecast": 0.12,
-    "n_ests": null,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -4241,7 +4241,7 @@
    "TRAX": {
     "time": "tbd",
     "eps_forecast": -0.78,
-    "n_ests": 7.0,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -4262,7 +4262,7 @@
    "ALMR": {
     "time": "tbd",
     "eps_forecast": -0.28,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -4318,7 +4318,7 @@
    "LIME": {
     "time": "tbd",
     "eps_forecast": -0.25,
-    "n_ests": 5.0,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -4346,7 +4346,7 @@
    "MLAB": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 7.0,
+    "n_ests": 3.0,
     "last_year_eps": 2.46,
     "fiscal_q": "Dec/2026"
    },
@@ -4423,7 +4423,7 @@
    "AUDC": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 3.0,
     "last_year_eps": 0.1,
     "fiscal_q": "Dec/2026"
    },
@@ -4444,7 +4444,7 @@
    "UBCP": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 7.0,
+    "n_ests": 3.0,
     "last_year_eps": 0.35,
     "fiscal_q": "Dec/2026"
    },
@@ -4458,14 +4458,14 @@
    "KTCC": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 7.0,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
    "COOT": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 3.0,
     "last_year_eps": null,
     "fiscal_q": "Sep/2026"
    }
@@ -4915,7 +4915,7 @@
    "HZN": {
     "time": "tbd",
     "eps_forecast": 1.41,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": 1.41,
     "fiscal_q": "Dec/2026"
    },
@@ -4929,7 +4929,7 @@
    "UHAL.B": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": -0.23,
     "fiscal_q": "Dec/2026"
    },
@@ -5090,7 +5090,7 @@
    "OGC": {
     "time": "tbd",
     "eps_forecast": 1.03,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5139,7 +5139,7 @@
    "DHT": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": 0.41,
     "fiscal_q": "Dec/2026"
    },
@@ -5188,7 +5188,7 @@
    "VGNT": {
     "time": "tbd",
     "eps_forecast": 1.92,
-    "n_ests": 5.0,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5286,7 +5286,7 @@
    "LYNX": {
     "time": "tbd",
     "eps_forecast": 0.16,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5342,7 +5342,7 @@
    "NHP": {
     "time": "tbd",
     "eps_forecast": 0.2,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5398,7 +5398,7 @@
    "ODTX": {
     "time": "tbd",
     "eps_forecast": -1.14,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5419,7 +5419,7 @@
    "HMH": {
     "time": "tbd",
     "eps_forecast": 0.13,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5461,7 +5461,7 @@
    "SGU": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": 0.89,
     "fiscal_q": "Dec/2026"
    },
@@ -5503,7 +5503,7 @@
    "TWIN": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 2.0,
     "last_year_eps": 0.04,
     "fiscal_q": "Dec/2026"
    },
@@ -5524,7 +5524,7 @@
    "RM": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": 1.3,
     "fiscal_q": "Dec/2026"
    },
@@ -5552,7 +5552,7 @@
    "FISN": {
     "time": "tbd",
     "eps_forecast": -0.43,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    },
@@ -5587,21 +5587,21 @@
    "BOTJ": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": 0.6,
     "fiscal_q": "Dec/2026"
    },
    "ZKIN": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Sep/2026"
    },
    "GEG": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": -0.5,
     "fiscal_q": "Dec/2026"
    },
@@ -5615,35 +5615,35 @@
    "GEOS": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": -0.76,
     "fiscal_q": "Dec/2026"
    },
    "ARTW": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": -0.13,
     "fiscal_q": "Nov/2026"
    },
    "ARAY": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": null,
+    "n_ests": 2.0,
     "last_year_eps": -4.4,
     "fiscal_q": "Dec/2026"
    },
    "NHTC": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 6.0,
+    "n_ests": 2.0,
     "last_year_eps": -0.05,
     "fiscal_q": "Dec/2026"
    },
    "SCPQ": {
     "time": "tbd",
     "eps_forecast": null,
-    "n_ests": 5.0,
+    "n_ests": 2.0,
     "last_year_eps": null,
     "fiscal_q": "Dec/2026"
    }
