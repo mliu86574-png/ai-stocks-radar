@@ -15,9 +15,9 @@ AI basket (equal weight): **-0.8%** on the day, **+20.3%** YTD vs QQQ +2.8%.
 
 | Date | Company | Timing | EPS consensus | Typical move |
 |---|---|---|---:|---:|
-| 2026-12-17 | MU | after close | 38.01 | ±7.3% |
+| 2026-12-17 | MU | after close | 38.22 | ±7.3% |
 | 2027-01-21 | TSM | TBC | 5.17 | ±3.7% |
-| 2027-01-27 | ASML | TBC | 17.08 | ±2.8% |
+| 2027-01-27 | ASML | TBC | 16.98 | ±2.8% |
 | 2027-01-27 | META | TBC | 8.12 | ±8.6% |
 | 2027-01-27 | MSFT | TBC | 4.86 | ±7.4% |
 | 2027-01-27 | NOW | TBC | 0.62 | ±16.5% |
@@ -26,7 +26,7 @@ AI basket (equal weight): **-0.8%** on the day, **+20.3%** YTD vs QQQ +2.8%.
 
 **Volume-based flow signals:** inflow AVGO; outflow NVDA, TSM, ASML, ARM, MSFT, GOOGL, AAPL, ORCL, NOW, CRM, SNOW, SMCI, CEG.
 
-_Last updated 2026-12-15 10:27 UTC._
+_Last updated 2026-12-15 15:54 UTC._
 <!-- RADAR:END -->
 
 ## What it covers

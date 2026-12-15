@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 10:27",
+ "updated": "2026-12-15 15:54",
  "sources": [
   {
    "source": "Yahoo Finance",
@@ -28,8 +28,8 @@
   {
    "source": "Nasdaq.com",
    "item": "insider",
-   "ok": "ok",
-   "note": "23 fresh, 0 cached, 0 missing"
+   "ok": "cached",
+   "note": "22 fresh, 1 cached, 0 missing"
   },
   {
    "source": "Nasdaq.com",
