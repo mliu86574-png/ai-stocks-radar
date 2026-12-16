@@ -9,7 +9,7 @@ A daily, automated radar for US AI stocks: when each company reports, what the m
 ## Latest
 
 <!-- RADAR:START -->
-AI basket (equal weight): **-0.8%** on the day, **+20.3%** YTD vs QQQ +2.8%.
+AI basket (equal weight): **+0.3%** on the day, **+20.6%** YTD vs QQQ +2.0%.
 
 **Next earnings**
 
@@ -24,9 +24,9 @@ AI basket (equal weight): **-0.8%** on the day, **+20.3%** YTD vs QQQ +2.8%.
 | 2027-02-01 | PLTR | TBC | 0.41 | ±12.6% |
 | 2027-02-02 | AMD | TBC | 2.59 | ±11.8% |
 
-**Volume-based flow signals:** inflow AVGO; outflow NVDA, TSM, ASML, ARM, MSFT, GOOGL, AAPL, ORCL, NOW, CRM, SNOW, SMCI, CEG.
+**Volume-based flow signals:** inflow AVGO, MRVL; outflow NVDA, TSM, ASML, ARM, MSFT, GOOGL, AAPL, NOW, CRM, SNOW, SMCI, CEG.
 
-_Last updated 2026-12-15 15:54 UTC._
+_Last updated 2026-12-16 06:15 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
