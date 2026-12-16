@@ -758,8 +758,8 @@
    "surprise_pct": 4.35,
    "reaction": 3.403409819253933
   },
-  "eps_rev_1m_pct": 0.8219178082191858,
-  "eps_qtr_mean": 3.68
+  "eps_rev_1m_pct": 6.301369863013706,
+  "eps_qtr_mean": 3.88
  },
  {
   "symbol": "CEG",
@@ -1055,8 +1055,8 @@
    "surprise_pct": 7.69,
    "reaction": 11.463264046100008
   },
-  "eps_rev_1m_pct": 0.0,
-  "eps_qtr_mean": 1.65
+  "eps_rev_1m_pct": 1.81818181818183,
+  "eps_qtr_mean": 1.68
  },
  {
   "symbol": "SNOW",
