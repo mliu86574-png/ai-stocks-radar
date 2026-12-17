@@ -9,24 +9,24 @@ A daily, automated radar for US AI stocks: when each company reports, what the m
 ## Latest
 
 <!-- RADAR:START -->
-AI basket (equal weight): **+0.3%** on the day, **+20.6%** YTD vs QQQ +2.0%.
+AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
 
 **Next earnings**
 
 | Date | Company | Timing | EPS consensus | Typical move |
 |---|---|---|---:|---:|
-| 2026-12-17 | MU | after close | 38.22 | ±7.3% |
-| 2027-01-21 | TSM | TBC | 5.17 | ±3.7% |
-| 2027-01-27 | ASML | TBC | 16.98 | ±2.8% |
-| 2027-01-27 | META | TBC | 8.12 | ±8.6% |
-| 2027-01-27 | MSFT | TBC | 4.86 | ±7.4% |
-| 2027-01-27 | NOW | TBC | 0.62 | ±16.5% |
-| 2027-02-01 | PLTR | TBC | 0.41 | ±12.6% |
-| 2027-02-02 | AMD | TBC | 2.59 | ±11.8% |
+| 2026-12-17 | MU | after close | 38.22 | – |
+| 2027-01-21 | TSM | TBC | 5.17 | – |
+| 2027-01-27 | ASML | TBC | 16.98 | – |
+| 2027-01-27 | META | TBC | 8.12 | – |
+| 2027-01-27 | MSFT | TBC | 4.86 | – |
+| 2027-01-27 | NOW | TBC | 0.62 | – |
+| 2027-02-01 | PLTR | TBC | 0.41 | – |
+| 2027-02-02 | AMD | TBC | 2.59 | – |
 
-**Volume-based flow signals:** inflow AVGO, MRVL; outflow NVDA, TSM, ASML, ARM, MSFT, GOOGL, AAPL, NOW, CRM, SNOW, SMCI, CEG.
+**Volume-based flow signals:** inflow none; outflow none.
 
-_Last updated 2026-12-16 21:31 UTC._
+_Last updated 2026-12-17 18:04 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
