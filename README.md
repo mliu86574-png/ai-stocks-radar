@@ -15,7 +15,6 @@ AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
 
 | Date | Company | Timing | EPS consensus | Typical move |
 |---|---|---|---:|---:|
-| 2026-12-17 | MU | after close | 38.22 | – |
 | 2027-01-21 | TSM | TBC | 5.17 | – |
 | 2027-01-27 | ASML | TBC | 16.98 | – |
 | 2027-01-27 | META | TBC | 8.12 | – |
@@ -23,10 +22,11 @@ AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
 | 2027-01-27 | NOW | TBC | 0.62 | – |
 | 2027-02-01 | PLTR | TBC | 0.41 | – |
 | 2027-02-02 | AMD | TBC | 2.59 | – |
+| 2027-02-02 | SMCI | TBC | 1.66 | – |
 
 **Volume-based flow signals:** inflow none; outflow none.
 
-_Last updated 2026-12-17 18:04 UTC._
+_Last updated 2026-12-18 01:02 UTC._
 <!-- RADAR:END -->
 
 ## What it covers

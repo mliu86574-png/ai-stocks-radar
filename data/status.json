@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 18:04",
+ "updated": "2026-12-18 01:02",
  "sources": [
   {
    "source": "Yahoo Finance",
@@ -59,7 +59,7 @@
    "source": "Nasdaq.com",
    "item": "earnings calendar",
    "ok": "cached",
-   "note": "0 dates fresh, 7 from cache"
+   "note": "0 dates fresh, 6 from cache"
   }
  ]
 }
