@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18 17:55",
+ "updated": "2026-12-19 00:56",
  "sources": [
   {
    "source": "Yahoo Finance",
    "item": "daily prices",
-   "ok": "failed",
-   "note": "0 ok; failed: NVDA, AMD, AVGO, TSM, ASML, MU, ARM, MRVL, MSFT, GOOGL, AMZN, META, AAPL, ORCL, PLTR, NOW, CRM, SNOW, ANET, DELL, SMCI, VRT, CEG, QQQ, SPY, SMH, SOXX, IGV, AIQ, BOTZ"
+   "ok": "partial",
+   "note": "1 ok; failed: NVDA, AMD, TSM, ASML, MU, ARM, MRVL, MSFT, GOOGL, AMZN, META, AAPL, ORCL, PLTR, NOW, CRM, SNOW, ANET, DELL, SMCI, VRT, CEG, QQQ, SPY, SMH, SOXX, IGV, AIQ, BOTZ"
   },
   {
    "source": "Nasdaq.com",

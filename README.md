@@ -9,7 +9,7 @@ A daily, automated radar for US AI stocks: when each company reports, what the m
 ## Latest
 
 <!-- RADAR:START -->
-AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
+AI basket (equal weight): **+0.5%** on the day, **+13.0%** YTD vs QQQ –.
 
 **Next earnings**
 
@@ -24,9 +24,9 @@ AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
 | 2027-02-02 | AMD | TBC | 2.59 | – |
 | 2027-02-02 | SMCI | TBC | 1.66 | – |
 
-**Volume-based flow signals:** inflow none; outflow none.
+**Volume-based flow signals:** inflow AVGO; outflow none.
 
-_Last updated 2026-12-18 17:55 UTC._
+_Last updated 2026-12-19 00:56 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
