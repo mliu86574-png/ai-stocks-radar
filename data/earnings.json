@@ -315,7 +315,7 @@
   "n_ests": 15.0,
   "last_year_eps": 1.24,
   "fiscal_q": "Dec/2026",
-  "avg_move": null,
+  "avg_move": 11.831169459651386,
   "beats": 4,
   "n_hist": 4,
   "history": [
@@ -325,7 +325,7 @@
     "eps": 1.84,
     "consensus": 1.68,
     "surprise_pct": 9.52,
-    "reaction": null
+    "reaction": 4.699683534725763
    },
    {
     "quarter": "Jun 2026",
@@ -333,7 +333,7 @@
     "eps": 1.44,
     "consensus": 1.35,
     "surprise_pct": 6.67,
-    "reaction": null
+    "reaction": -0.5344228246088156
    },
    {
     "quarter": "Mar 2026",
@@ -341,7 +341,7 @@
     "eps": 1.11,
     "consensus": 1.06,
     "surprise_pct": 4.72,
-    "reaction": null
+    "reaction": 23.37940039402826
    },
    {
     "quarter": "Dec 2025",
@@ -349,7 +349,7 @@
     "eps": 1.24,
     "consensus": 1.11,
     "surprise_pct": 11.71,
-    "reaction": null
+    "reaction": -18.711171085242707
    }
   ],
   "recent": null,
