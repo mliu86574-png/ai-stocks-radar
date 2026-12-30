@@ -26,7 +26,7 @@ AI basket (equal weight): **–** on the day, **–** YTD vs QQQ –.
 
 **Volume-based flow signals:** inflow none; outflow none.
 
-_Last updated 2026-12-29 20:28 UTC._
+_Last updated 2026-12-30 02:16 UTC._
 <!-- RADAR:END -->
 
 ## What it covers
